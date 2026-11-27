@@ -4,19 +4,37 @@ Release 1.0 is delivered in documented steps. Each step is a GitHub Issue with
 scope, acceptance evidence and specification references; milestone-sized steps
 are tagged as GitHub Releases.
 
-| Step | Focus | Exit evidence |
+## Status
+
+| Step | Focus | Status |
 | --- | --- | --- |
-| S00 | Repository publication and governance | Protected `main`, Wiki, issue plan, security settings |
-| S01 | Foundation: fixtures, money, calendar, replay | G01 evidence pack, fixture tests, replay UI, `v0.1.0` |
-| S02 | Settlement core and partner API | G01 via UI/API/SDK, dealing and invariant evidence, `v0.2.0` |
-| S03 | Policy Lab simulation | P01 comparison pack, cross-runtime hash equality, `v0.3.0` |
-| S04 | Live model adapter | Typed contract, 40-prompt evaluation, `v0.4.0` |
-| S05 | Account abstraction and eligibility | Persona matrix, sponsored receipts, proof vectors, `v0.5.0` |
-| S06 | Pinned local rollup | Protocol run, bridge trace, ADRs, `v0.6.0` |
-| S07 | Economics and operations | Benchmarks, drills, provider evaluation, `v0.7.0` |
-| S08 | Verification gates A01-A09 | Per-gate artifacts, offline verifier, `v0.8.0` |
-| S09 | Public release | Public replay, release package, `v1.0.0` |
-| S10 | Release film | MP4, WebVTT, transcript |
+| S00 | Repository publication and governance | Complete, except the Dependabot malware alert toggle, which has no API and waits for the maintainer UI action |
+| S01 | Foundation: fixtures, money, calendar, replay | Released as `v0.1.0` |
+| S02 | Settlement core and partner API | Next |
+| S03 | Policy Lab simulation | Planned |
+| S04 | Live model adapter | Planned |
+| S05 | Account abstraction and eligibility | Planned |
+| S06 | Pinned local rollup | Planned |
+| S07 | Economics and operations | Planned |
+| S08 | Verification gates A01-A09 | Planned |
+| S09 | Public release | Planned |
+| S10 | Release film | Planned |
+
+## Exit evidence by step
+
+| Step | Exit evidence |
+| --- | --- |
+| S00 | Protected `main`, Wiki, issue plan, security settings |
+| S01 | G01 evidence pack, fixture tests, replay UI, `v0.1.0` |
+| S02 | G01 via UI/API/SDK, dealing and invariant evidence, `v0.2.0` |
+| S03 | P01 comparison pack, cross-runtime hash equality, `v0.3.0` |
+| S04 | Typed contract, 40-prompt evaluation, `v0.4.0` |
+| S05 | Persona matrix, sponsored receipts, proof vectors, `v0.5.0` |
+| S06 | Protocol run, bridge trace, ADRs, `v0.6.0` |
+| S07 | Benchmarks, drills, provider evaluation, `v0.7.0` |
+| S08 | Per-gate artifacts and offline verifier, `v0.8.0` |
+| S09 | Public replay and release package, `v1.0.0` |
+| S10 | MP4, WebVTT and transcript |
 
 ## Acceptance gates
 
@@ -31,3 +49,12 @@ Pull requests and green CI are required on `main`; linear history, no force
 pushes. Money is integer base units. Simulation results are reproducible from
 canonical JSON hashes. Model output never executes directly. Repository
 documentation is English and does not record current calendar dates.
+
+## Release train
+
+`v0.1.0` Foundation, `v0.2.0` Settlement core, `v0.3.0` Policy Lab comparison,
+`v0.4.0` Live model adapter, `v0.5.0` Sponsored account lane and eligibility,
+`v0.6.0` Pinned local rollup, `v0.7.0` Economics and operations, `v0.8.0`
+Verification gates, `v1.0.0` Public release.
+
+See the Releases page for published artifacts.

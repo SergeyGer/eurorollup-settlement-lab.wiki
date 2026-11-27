@@ -42,13 +42,19 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 - [[Evidence-and-Verification]] — reproducible packs and the verifier
 - [[Development-Setup]] — local commands and repository layout
 - [[Security]] — controls, reporting and scope
+- [[Releases]] — published versions and evidence artifacts
 - [[Glossary]] — shared vocabulary
 
 ## Status
 
 Release 1.0 is in development, delivered in documented GitHub Issues and
-Milestones. Repository documentation is written in English and does not record
-current calendar dates; fixture dates are test content.
+Milestones. The foundation step is released as `v0.1.0`: frozen fixtures,
+integer money arithmetic, the versioned UTC calendar, the G01 portfolio replay
+and a reproducible evidence pack. The next step is the settlement core and
+partner API.
+
+Repository documentation is written in English and does not record current
+calendar dates; fixture dates are test content.
 
 The source specification is preserved in the repository at
 `docs/reference/specification.md`.
