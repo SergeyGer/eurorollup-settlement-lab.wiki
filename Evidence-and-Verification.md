@@ -42,12 +42,16 @@ and exits non-zero with the first mismatch. Packs are read-only for verifiers.
 | `evidence/a02/api-dealing-cases.json` | A02 API | `pnpm scenario:api -- --check` |
 | `evidence/a06/invariants.json` | A06 | `pnpm scenario:api -- --check` |
 | `evidence/policy-lab/p01-comparison.json` | A09 deterministic subset | `pnpm policy:replay -- --check` |
+| `evidence/policy-lab/eval.json` | A09 live-model evaluation | `pnpm policy:eval -- --verify-only` |
+| `evidence/policy-lab/live-model-draft.json` | A09 recorded live capture | `pnpm policy:record` |
 
 The partner API also reproduces the G01 journey over HTTP with
 `pnpm demo:partner`, the generated OpenAPI document is checked with
 `pnpm api:openapi -- --check`, and the P01 Policy Lab pack is verified with
 `pnpm policy:verify`. The browser Policy Lab compares its locally computed pack
-digest with the committed CLI pack at runtime.
+digest with the committed CLI pack at runtime. The live-model evaluation is
+validated with `pnpm policy:eval -- --verify-only`, and the recorded live capture
+is produced with `pnpm policy:record`.
 
 Committed release evidence lives under `evidence/`; transient runs stay in the
 ignored `evidence/tmp/`.

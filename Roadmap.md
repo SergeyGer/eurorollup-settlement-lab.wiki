@@ -12,7 +12,8 @@ are tagged as GitHub Releases.
 | S01 | Foundation: fixtures, money, calendar, replay | Released as `v0.1.0` |
 | S02 | Settlement core and partner API | Released as `v0.2.0` |
 | S03 | AI Policy Lab and P01 comparison | Released as `v0.3.0` |
-| S04 | Live local model adapter and 40-prompt evaluation | Next |
+| S04 | Live local model adapter and 40-prompt evaluation | Released as `v0.4.0` |
+| S05 | Sponsored account lane, sponsorship policy and eligibility circuit | Next |
 | S05 | Account abstraction and eligibility | Planned |
 | S06 | Pinned local rollup | Planned |
 | S07 | Economics and operations | Planned |
@@ -52,9 +53,10 @@ documentation is English and does not record current calendar dates.
 
 ## Release train
 
-Published: `v0.1.0` Foundation, `v0.2.0` Settlement core, `v0.3.0` AI Policy Lab.
-Planned: `v0.4.0` Live model adapter, `v0.5.0` Sponsored account lane and
-eligibility, `v0.6.0` Pinned local rollup, `v0.7.0` Economics and operations,
-`v0.8.0` Verification gates, `v1.0.0` Public release.
+Published: `v0.1.0` Foundation, `v0.2.0` Settlement core, `v0.3.0` AI Policy
+Lab, `v0.4.0` Live model adapter.
+Planned: `v0.5.0` Sponsored account lane and eligibility, `v0.6.0` Pinned local
+rollup, `v0.7.0` Economics and operations, `v0.8.0` Verification gates,
+`v1.0.0` Public release.
 
 See the Releases page for published artifacts.

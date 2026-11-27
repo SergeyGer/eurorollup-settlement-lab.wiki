@@ -45,6 +45,7 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 - [[Releases]] — published versions and evidence artifacts
 - [[Partner API]] — endpoints, roles, idempotency and error contract
 - [[Policy Lab]] — the Friday cutoff experiment, contract and digests
+- [[Live Model Adapter]] — pinned local model, failure policy and A09 evaluation
 - [[Releases]] — published versions and evidence artifacts
 - [[Glossary]] — shared vocabulary
 
@@ -61,8 +62,11 @@ Milestones. Released steps:
   the A02/A06 evidence.
 - `v0.3.0` — AI Policy Lab: typed proposal contract, revisioned drafts,
   deterministic P01 two-branch comparison, scenario API and browser Policy Lab.
+- `v0.4.0` — live local model adapter: pinned `qwen3:4b`, one-retry failure
+  policy, 40-prompt A09 evaluation and a genuine recorded live capture.
 
-Next step: a live local model adapter and the 40-prompt evaluation.
+Next step: sponsored account lane, sponsorship policy and the eligibility
+circuit.
 
 Repository documentation is written in English and does not record current
 calendar dates; fixture dates are test content.

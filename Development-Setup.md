@@ -12,6 +12,7 @@ pnpm scenario:golden
 pnpm scenario:api
 pnpm policy:replay
 pnpm policy:verify
+pnpm policy:eval -- --verify-only
 pnpm verify
 pnpm dev
 pnpm api
@@ -25,7 +26,7 @@ pnpm api:openapi
 apps/web             Browser replay and Local API lab ticket
 apps/api             Local partner API, event log and outbox worker
 packages/dealing     Pure deterministic dealing engine
-packages/policy-lab  Proposal schema, draft revisions and P01 two-branch replay
+packages/policy-lab  Proposal schema, draft revisions, P01 two-branch replay and live model adapter
 packages/sdk         Typed partner SDK and HTTP client
 contracts            Foundry contracts
 circuits             Noir eligibility circuit and vectors

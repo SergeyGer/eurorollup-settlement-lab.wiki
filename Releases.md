@@ -4,6 +4,35 @@ Release notes and evidence artifacts are published as GitHub Releases. A release
 is tagged from a protected `main` commit whose CI run passed, and it carries the
 evidence for the acceptance gates covered by that step.
 
+## v0.4.0 — Live local model adapter
+
+Delivers development step S04: a working local inference adapter, the
+confirmation boundary, a genuine recorded live capture and the 40-prompt A09
+evaluation.
+
+- Ollama-backed adapter pinned to `qwen3:4b`, prompt version `p01-live-v10`,
+  temperature 0, seed 42, context 4096, 120-token budget.
+- Structured-output contract: decoding schema plus full proposal-schema
+  validation; one retry with schema feedback; recoverable `MODEL_OUTPUT_INVALID`,
+  `MODEL_TIMEOUT` and `MODEL_UNAVAILABLE` errors with `Retry-After`; no silent
+  preset fallback.
+- A09 evaluation: 20/20 valid paraphrases, 10/10 clarifications, 10/10
+  non-executable unsupported dispositions, no model errors.
+- Genuine recorded live capture in the recorded preset; captured draft and
+  deterministic comparison exported as separate files.
+- Scenario API live mode and `GET /v1/model/status`; browser live mode with model
+  metadata and always-available recorded/manual paths.
+
+Evidence assets attached to the release:
+
+- `eval.json` — A09 40-prompt evaluation report.
+- `live-model-draft.json` — genuine captured live proposal with draft and
+  confirmation digests.
+- `p01-comparison.json` and `p01-manifest.json` — deterministic comparison pack.
+- `openapi.json` — 19 documented API paths including `/v1/model/status`.
+
+Verification record: `docs/verification/s04-live-model.md`.
+
 ## v0.3.0 — AI Policy Lab
 
 Delivers development step S03: the typed proposal contract, revisioned drafts

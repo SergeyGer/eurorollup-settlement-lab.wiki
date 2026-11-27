@@ -67,6 +67,14 @@ eligibility rules stay fixed. A proposed rule equal to the current rule returns
 to Monday; a closed Monday with a Tuesday NAV moves the candidate to Tuesday; a
 missing Monday NAV keeps the candidate order pending with EUR 300.00 reserved.
 
+## Live model drafting
+
+A local model can draft the typed proposal. The adapter is pinned to
+`qwen3:4b` with prompt version `p01-live-v10`; invalid output is retried once
+with schema feedback and then rejected with a recoverable error, never silently
+replaced by the recorded preset. See [[Live Model Adapter]] for the contract and
+the 40-prompt A09 evaluation.
+
 ## Commands
 
 ```bash
