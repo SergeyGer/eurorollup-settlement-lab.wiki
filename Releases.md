@@ -4,6 +4,32 @@ Release notes and evidence artifacts are published as GitHub Releases. A release
 is tagged from a protected `main` commit whose CI run passed, and it carries the
 evidence for the acceptance gates covered by that step.
 
+## v0.3.0 — AI Policy Lab
+
+Delivers development step S03: the typed proposal contract, revisioned drafts
+with confirmation binding, the deterministic P01 two-branch comparison, scenario
+API endpoints and the browser AI Policy Lab view.
+
+- `packages/policy-lab`: discriminated proposal schema, draft revisioning,
+  confirmation digests and the shared two-branch replay.
+- Scenario API: drafts, edits, confirmation-bound runs, run status and evidence
+  download, with session ownership and idempotent run retries.
+- Browser Policy Lab implementing the five guided states and verifying its locally
+  computed pack digest against the committed CLI evidence at runtime.
+- Boundary replay cases: cutoff instants, closed Monday with Tuesday NAV, missing
+  Monday NAV.
+
+Evidence assets attached to the release:
+
+- `p01-comparison.json` — P01 evidence pack, comparison digest
+  `c5405bc564a1a2d44b5485aa14bddf6e29af91dfba2d560177cde58e8d1f5f2f`, pack digest
+  `653646b2f9031af28b7b7a95687fd02e3ab368b72456d4605503c65296c1738d`.
+- `p01-manifest.json` — file digest and pack identifiers.
+- Policy Lab screenshots.
+- OpenAPI document with the scenario endpoints.
+
+Verification record: `docs/verification/s03-policy-lab.md`.
+
 ## v0.2.0 — Settlement core
 
 Delivers development step S02: the local partner API, durable event log and

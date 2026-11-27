@@ -44,6 +44,7 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 - [[Security]] — controls, reporting and scope
 - [[Releases]] — published versions and evidence artifacts
 - [[Partner API]] — endpoints, roles, idempotency and error contract
+- [[Policy Lab]] — the Friday cutoff experiment, contract and digests
 - [[Releases]] — published versions and evidence artifacts
 - [[Glossary]] — shared vocabulary
 
@@ -58,8 +59,10 @@ Milestones. Released steps:
 - `v0.2.0` — settlement core: local partner API, durable event log and outbox,
   idempotent orders, cancellation windows, typed SDK, browser Local API lab and
   the A02/A06 evidence.
+- `v0.3.0` — AI Policy Lab: typed proposal contract, revisioned drafts,
+  deterministic P01 two-branch comparison, scenario API and browser Policy Lab.
 
-Next step: the Policy Lab simulation and the Friday cutoff comparison.
+Next step: a live local model adapter and the 40-prompt evaluation.
 
 Repository documentation is written in English and does not record current
 calendar dates; fixture dates are test content.
