@@ -1,1 +1,54 @@
-Welcome to the eurorollup-settlement-lab wiki!
+# EuroRollup Settlement Lab
+
+An open-source euro settlement sandbox for crypto trades and tokenized fund
+orders, with an AI Policy Lab that turns a plain-English dealing-rule question
+into a confirmed, replayable comparison.
+
+**Synthetic data only.** The sandbox uses invented balances, prices, instruments
+and identities. It moves no real funds, serves no real investors, and is not
+financial, legal or regulatory advice.
+
+## What the project demonstrates
+
+A crypto purchase has filled while a fund subscription waits for its net asset
+value (NAV). EuroRollup shows exactly when cash becomes an asset, reserves
+pending cash explicitly, and links every state change to a reproducible receipt.
+
+- **Investor portfolio** — buy or sell test wrapped ETH, subscribe or redeem
+  fictional fund units, inspect cash reservations and policy holds.
+- **Product owner workspace** — ask an English question about the weekly fund
+  cutoff, inspect the typed rule change, confirm it and compare affected orders.
+- **Institutional developer** — place the same orders through the typed API and
+  verify the evidence pack with a command-line verifier.
+- **Public visitor** — watch the release film, step through the recorded
+  settlement and run the reference policy comparison in the browser.
+
+## Golden fixtures
+
+G01 (one investor, two lifecycles): seed 1,000.00 dEUR, buy EUR 200 of tWETH at
+2,000.00 with a EUR 0.05 charge, reserve EUR 300 for eFUND, allocate 3.125000
+units at an authorized NAV of 96.00, closing value 999.95 dEUR.
+
+P01 (Friday cutoff experiment): two EUR 300 fund subscriptions. Moving the
+Friday cutoff from 16:00 to 15:00 UTC changes 1 of 2 orders and leaves EUR 300
+more reserved at Friday close; the later order receives 3.000000 instead of
+3.125000 units at the Monday NAV.
+
+## Start here
+
+- [[Architecture]] — components, settlement states and determinism rules
+- [[Fixtures]] — G01, P01, calendar and instruments
+- [[Roadmap]] — delivery steps and release train
+- [[Evidence-and-Verification]] — reproducible packs and the verifier
+- [[Development-Setup]] — local commands and repository layout
+- [[Security]] — controls, reporting and scope
+- [[Glossary]] — shared vocabulary
+
+## Status
+
+Release 1.0 is in development, delivered in documented GitHub Issues and
+Milestones. Repository documentation is written in English and does not record
+current calendar dates; fixture dates are test content.
+
+The source specification is preserved in the repository at
+`docs/reference/specification.md`.
