@@ -46,6 +46,8 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 - [[Partner API]] — endpoints, roles, idempotency and error contract
 - [[Policy Lab]] — the Friday cutoff experiment, contract and digests
 - [[Live Model Adapter]] — pinned local model, failure policy and A09 evaluation
+- [[Eligibility and Sponsorship]] — Noir proofs, three personas and policy gaps
+- [[Account Abstraction]] — sponsored UserOperations and offline receipts
 - [[Releases]] — published versions and evidence artifacts
 - [[Glossary]] — shared vocabulary
 
@@ -64,9 +66,10 @@ Milestones. Released steps:
   deterministic P01 two-branch comparison, scenario API and browser Policy Lab.
 - `v0.4.0` — live local model adapter: pinned `qwen3:4b`, one-retry failure
   policy, 40-prompt A09 evaluation and a genuine recorded live capture.
+- `v0.5.0` — eligibility and sponsorship: real Noir membership circuit,
+  three-persona policy matrix, browser proving and the sponsored account lane.
 
-Next step: sponsored account lane, sponsorship policy and the eligibility
-circuit.
+Next step: pinned local rollup, blob batch publication and bridge withdrawal.
 
 Repository documentation is written in English and does not record current
 calendar dates; fixture dates are test content.

@@ -44,6 +44,10 @@ and exits non-zero with the first mismatch. Packs are read-only for verifiers.
 | `evidence/policy-lab/p01-comparison.json` | A09 deterministic subset | `pnpm policy:replay -- --check` |
 | `evidence/policy-lab/eval.json` | A09 live-model evaluation | `pnpm policy:eval -- --verify-only` |
 | `evidence/policy-lab/live-model-draft.json` | A09 recorded live capture | `pnpm policy:record` |
+| `evidence/a03/policy-matrix.json` | A03 eligibility policy matrix | `pnpm eligibility:matrix -- --check` |
+| `evidence/a03/proof-vectors.json` | A03 proof vectors | `pnpm eligibility:verify` |
+| `evidence/a03/browser-proving.json` | A03 browser proving measurement | Playwright measurement |
+| `evidence/a04/aa-receipts.json` | A04 sponsored UserOperations | `pnpm aa:verify` |
 
 The partner API also reproduces the G01 journey over HTTP with
 `pnpm demo:partner`, the generated OpenAPI document is checked with
@@ -51,7 +55,10 @@ The partner API also reproduces the G01 journey over HTTP with
 `pnpm policy:verify`. The browser Policy Lab compares its locally computed pack
 digest with the committed CLI pack at runtime. The live-model evaluation is
 validated with `pnpm policy:eval -- --verify-only`, and the recorded live capture
-is produced with `pnpm policy:record`.
+is produced with `pnpm policy:record`. The eligibility policy matrix, proofs and
+sponsored UserOperation receipts are verified with `pnpm eligibility:verify` and
+`pnpm aa:verify`; the browser proving measurement is recorded in
+`evidence/a03/browser-proving.json`.
 
 Committed release evidence lives under `evidence/`; transient runs stay in the
 ignored `evidence/tmp/`.

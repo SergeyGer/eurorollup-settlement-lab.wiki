@@ -4,6 +4,37 @@ Release notes and evidence artifacts are published as GitHub Releases. A release
 is tagged from a protected `main` commit whose CI run passed, and it carries the
 evidence for the acceptance gates covered by that step.
 
+## v0.5.0 — Eligibility and sponsorship
+
+Delivers development step S05: the issuer's eligibility decision becomes a real
+zero-knowledge proof, the dealing policy becomes a documented three-persona
+matrix, and the sponsored account lane runs against the pinned ERC-4337
+EntryPoint.
+
+- Noir UltraHonk eligibility circuit with committed artifact, verification key and
+  verifier metadata; two issuer epochs with a root rotation.
+- Three-persona policy matrix with 19 decisions and 9 assertions, all passing;
+  root-rotation hold keeps reserved cash and mints no units.
+- Independent `SPONSOR_LIMIT` decision; holdings untouched.
+- Browser proving measured on the release build: cold 20,530 ms including backend
+  initialisation, warm 3,334/3,285 ms, verification ~1.3 s.
+- Sponsored UserOperations on a local Anvil chain: sponsored success, included
+  failure that still costs the sponsor, exhausted sponsor reverting with
+  `FailedOp(0, AA31 paymaster deposit too low)`.
+- Six new API endpoints (25 documented paths) and a managed-order eligibility
+  gate that writes no state when it declines.
+
+Evidence assets attached to the release:
+
+- `policy-matrix.json` — 19 decisions, 9 assertions.
+- `proof-vectors.json` — 3/3 positive proofs verified, 5/5 negative vectors
+  rejected.
+- `browser-proving.json` — cold/warm proving and verification measurements.
+- `aa-receipts.json` — the three observed sponsored UserOperations.
+- `openapi.json` — 25 documented API paths.
+
+Verification record: `docs/verification/s05-eligibility-aa.md`.
+
 ## v0.4.0 — Live local model adapter
 
 Delivers development step S04: a working local inference adapter, the

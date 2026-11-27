@@ -31,7 +31,9 @@ repository at `docs/api/partner-api.md`.
 | System | `GET /v1/health`, `GET /openapi.json` |
 | Partner | `POST /v1/quotes`, `POST /v1/orders`, `GET /v1/orders`, `GET /v1/orders/{id}`, `POST /v1/orders/{id}/cancel`, `GET /v1/portfolios`, `GET /v1/portfolios/{id}` |
 | Issuer | `POST /v1/issuer/nav` (requires `x-role-identity`) |
+| Model | `GET /v1/model/status` |
 | Policy Lab | `POST /v1/scenarios/drafts`, `PATCH /v1/scenarios/{id}/draft`, `POST /v1/scenarios/{id}/runs`, `GET /v1/scenario-runs/{id}`, `GET /v1/scenario-runs/{id}/evidence` |
+| Eligibility | `GET /v1/eligibility/policy`, `GET /v1/eligibility/accounts/{accountId}`, `POST /v1/eligibility/proofs`, `POST /v1/eligibility/proofs/verify`, `GET /v1/sponsorship/status`, `GET /v1/account-abstraction/receipts` |
 | Dev | `GET/POST /v1/dev/clock`, `POST /v1/dev/price-source`, `POST /v1/dev/tick`, `POST /v1/dev/reset` |
 
 ## Idempotency and settlement

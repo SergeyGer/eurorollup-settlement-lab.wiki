@@ -27,6 +27,8 @@ apps/web             Browser replay and Local API lab ticket
 apps/api             Local partner API, event log and outbox worker
 packages/dealing     Pure deterministic dealing engine
 packages/policy-lab  Proposal schema, draft revisions, P01 two-branch replay and live model adapter
+packages/eligibility Eligibility policy, Noir prover, receipt verification and A03 evidence
+circuits             Pinned Noir eligibility circuit and offline hash tools
 packages/sdk         Typed partner SDK and HTTP client
 contracts            Foundry contracts
 circuits             Noir eligibility circuit and vectors
