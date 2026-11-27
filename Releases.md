@@ -4,6 +4,38 @@ Release notes and evidence artifacts are published as GitHub Releases. A release
 is tagged from a protected `main` commit whose CI run passed, and it carries the
 evidence for the acceptance gates covered by that step.
 
+## v0.2.0 — Settlement core
+
+Delivers development step S02: the local partner API, durable event log and
+outbox worker, typed SDK and the A02/A06 evidence.
+
+- Partner API endpoints: quotes, orders (accept/read/list/cancel), portfolios,
+  issuer NAV publication and local fixture controls; OpenAPI 3.1 committed.
+- Event-sourced persistence: the event log is the source of truth, projections
+  and the journal rebuild on startup, and the outbox worker is the only
+  settlement event writer.
+- Idempotent order acceptance, cancellation windows, fixed EUR 0.05 spot charge,
+  fund reservation and authorized-NAV allocation, redemption at the next
+  applicable NAV.
+- Typed SDK with a runnable quickstart that reproduces the G01 golden portfolio
+  over HTTP.
+- Browser Local API lab with the order ticket, live portfolio buckets, receipts,
+  money movements and fixture controls.
+
+Evidence assets attached to the release:
+
+- `golden-run.json` — G01 and G01-R replay for engine 0.2.0, digest
+  `e2dc0b07bca023a90d05f8f72a26d849066df694e766499a65b280ea350657df`.
+- `api-dealing-cases.json` — 19/19 A02 API dealing cases, digest
+  `95b542d22198fef92a078c52dd305babfc3229d5f7e12ec70e5028c28bbf5e43`.
+- `invariants.json` — 6/6 A06 invariants, digest
+  `14620af3535c0f4fbb9a6783cd7eac97589b34e97a5c321b371e7a55ae864104`.
+- `dealing-cases.json` — 8/8 boundary assignments.
+- `openapi.json` — generated OpenAPI 3.1 document.
+- Local API lab screenshots.
+
+Verification record: `docs/verification/s02-settlement-core.md`.
+
 ## v0.1.0 — Foundation
 
 Delivers development step S01: the frozen vocabulary of the project plus a

@@ -33,5 +33,18 @@ The verifier validates the schema version and file digests, rebuilds the
 journal, recomputes the stable digest, reads contract balances in devnet mode,
 and exits non-zero with the first mismatch. Packs are read-only for verifiers.
 
+## Committed evidence by step
+
+| Path | Gate | Reproduce with |
+| --- | --- | --- |
+| `evidence/g01/golden-run.json` | A01 | `pnpm scenario:golden -- --check` |
+| `evidence/a02/dealing-cases.json` | A02 boundary | `pnpm scenario:boundary -- --check` |
+| `evidence/a02/api-dealing-cases.json` | A02 API | `pnpm scenario:api -- --check` |
+| `evidence/a06/invariants.json` | A06 | `pnpm scenario:api -- --check` |
+
+The partner API also reproduces the G01 journey over HTTP with
+`pnpm demo:partner`, and the generated OpenAPI document is checked with
+`pnpm api:openapi -- --check`.
+
 Committed release evidence lives under `evidence/`; transient runs stay in the
 ignored `evidence/tmp/`.

@@ -43,15 +43,23 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 - [[Development-Setup]] — local commands and repository layout
 - [[Security]] — controls, reporting and scope
 - [[Releases]] — published versions and evidence artifacts
+- [[Partner API]] — endpoints, roles, idempotency and error contract
+- [[Releases]] — published versions and evidence artifacts
 - [[Glossary]] — shared vocabulary
 
 ## Status
 
 Release 1.0 is in development, delivered in documented GitHub Issues and
-Milestones. The foundation step is released as `v0.1.0`: frozen fixtures,
-integer money arithmetic, the versioned UTC calendar, the G01 portfolio replay
-and a reproducible evidence pack. The next step is the settlement core and
-partner API.
+Milestones. Released steps:
+
+- `v0.1.0` — foundation: frozen fixtures, integer money arithmetic, the
+  versioned UTC calendar, the G01 portfolio replay and a reproducible evidence
+  pack.
+- `v0.2.0` — settlement core: local partner API, durable event log and outbox,
+  idempotent orders, cancellation windows, typed SDK, browser Local API lab and
+  the A02/A06 evidence.
+
+Next step: the Policy Lab simulation and the Friday cutoff comparison.
 
 Repository documentation is written in English and does not record current
 calendar dates; fixture dates are test content.

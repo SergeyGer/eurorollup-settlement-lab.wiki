@@ -9,17 +9,22 @@ pnpm typecheck
 pnpm test
 pnpm build
 pnpm scenario:golden
+pnpm scenario:api
+pnpm verify
 pnpm dev
+pnpm api
+pnpm demo:partner
+pnpm api:openapi
 ```
 
 ## Repository layout
 
 ```text
-apps/web             Browser replay and portfolio UI
-apps/api             HTTP API, order worker and simulation worker
+apps/web             Browser replay and Local API lab ticket
+apps/api             Local partner API, event log and outbox worker
 packages/dealing     Pure deterministic dealing engine
-packages/policy-lab  Typed AI proposal schemas and adapters
-packages/sdk         Typed partner SDK
+packages/policy-lab  Typed AI proposal schemas and adapters (S03/S04)
+packages/sdk         Typed partner SDK and HTTP client
 contracts            Foundry contracts
 circuits             Noir eligibility circuit and vectors
 fixtures             Frozen synthetic inputs
