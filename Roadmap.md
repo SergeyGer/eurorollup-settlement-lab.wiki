@@ -14,10 +14,8 @@ are tagged as GitHub Releases.
 | S03 | AI Policy Lab and P01 comparison | Released as `v0.3.0` |
 | S04 | Live local model adapter and 40-prompt evaluation | Released as `v0.4.0` |
 | S05 | Eligibility circuit, policy matrix and sponsored account lane | Released as `v0.5.0` |
-| S06 | Pinned local rollup, blob batch and bridge withdrawal | Next |
-| S05 | Account abstraction and eligibility | Planned |
-| S06 | Pinned local rollup | Planned |
-| S07 | Economics and operations | Planned |
+| S06 | Controlled local rollup, protocol run and bridge withdrawal | Released as `v0.6.0` |
+| S07 | Economics and operations | Next |
 | S08 | Verification gates A01-A09 | Planned |
 | S09 | Public release | Planned |
 | S10 | Release film | Planned |

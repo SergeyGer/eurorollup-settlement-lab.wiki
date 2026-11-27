@@ -23,10 +23,27 @@ and run IDs, so a fixed confirmed patch reproduces the same digest in the
 browser, the local service and the CLI. Chain-dependent values are observations
 and never enter the stable digest.
 
+## A05 protocol evidence
+
+The rollup evidence consists of two packs:
+
+- `evidence/a05/protocol-run.json` — chain ids, contract addresses, actor
+  inventory, pinned image digests, the L1 -> L2 deposit, six labelled L2
+  settlement transactions and the calldata batch transactions that advanced the
+  L2 safe head.
+- `evidence/a05/bridge-trace.json` — withdrawal initiation, output-root proof,
+  dispute-game resolution and portal finalization with the real configured
+  timers.
+
+Verify offline with `pnpm a05:verify` (also part of CI). Re-capture locally with
+`pnpm devnet:local:up && pnpm local:evidence`. Both packs record the calldata
+data-availability mode and the absence of blob-DA evidence explicitly.
+
 ## Verification
 
 ```bash
 pnpm verify --pack evidence/<pack>/manifest.json
+pnpm a05:verify
 ```
 
 The verifier validates the schema version and file digests, rebuilds the

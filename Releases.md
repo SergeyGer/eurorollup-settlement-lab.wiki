@@ -149,6 +149,40 @@ Evidence assets attached to the release:
 
 Verification record: `docs/verification/s01-foundation.md`.
 
+## v0.6.0 — Controlled rollup devnet and bridge withdrawal
+
+Tag: `v0.6.0`.
+
+### Added
+
+- Controlled local OP Stack devnet (`devnet/local/`, `pnpm devnet:local:up` and
+  `pnpm devnet:local:down`): anvil L1 with a synthetic two-second block clock,
+  op-deployer `v0.6.0` deploying the full L1 contract stack, op-reth `v2.4.0`,
+  op-node `v1.19.3` sequencer, op-batcher `v1.16.11` (calldata DA) and
+  op-proposer `v1.16.3`.
+- A05 evidence capture (`pnpm local:evidence`) and the offline verifier
+  (`pnpm a05:verify`, run in CI).
+- ADR-01 to ADR-04, `devnet/README.md` and `docs/verification/s06-protocol-run.md`.
+
+Evidence assets attached to the release:
+
+- `protocol-run.json` — chain ids `11155111` / `16584`, contract addresses, actor
+  roles, pinned images with resolved digests, a 0.5 ETH deposit, six labelled L2
+  settlement transactions and ten calldata batch transactions that advanced the L2
+  safe head to block 189.
+- `bridge-trace.json` — withdrawal
+  `0xfbdf46187f8f6d34e864473ee7b1c56d1c05d6c4a1aa32cd4f2acc4125ef79bc` proven
+  against dispute game 17, resolved to `DEFENDER_WINS`, and finalized on L1 with
+  tx `0xee79950e4773d3bd95fac9c71f28e7554aa739e26272ac342abbc37a7136b951`; the
+  recipient received exactly `100000000000000000` wei.
+
+Recorded limitations: the execution-only local L1 means batches use calldata mode
+(`blobDataAvailability: false`) and L1 consensus finality is not modelled; the
+real portal timers were satisfied with recorded private-clock accelerations. Blob
+DA remains an open gap.
+
+Verification record: `docs/verification/s06-protocol-run.md`.
+
 ## Release rules
 
 - A release requires the acceptance gates covered by its step to have evidence
