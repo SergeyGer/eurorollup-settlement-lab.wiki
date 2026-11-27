@@ -51,6 +51,14 @@ data-availability mode and the absence of blob-DA evidence explicitly.
 Verify offline with `pnpm a07:verify` (also in CI). Regenerate with
 `pnpm a07:economics`, `pnpm a07:operations` and `pnpm a07:batch-drill`.
 
+## Release checks
+
+`evidence/release-checks.json` is the machine-readable A01–A09 gate matrix: it lists each
+gate's status, validated evidence files with SHA-256 digests, the commands that were run,
+recorded limitations and missed targets. Verify offline with `pnpm release:verify`
+(also in CI); regenerate with `pnpm release:checks`. A08 stays pending until the public
+replay, downloadable pack and film exist.
+
 ## Verification
 
 ```bash

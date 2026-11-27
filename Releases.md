@@ -213,6 +213,51 @@ Evidence assets attached to the release:
 
 Verification record: `docs/economics/README.md`, `docs/operations/README.md`.
 
+## v0.8.0 — Verification gates and release candidate
+
+Tag: `v0.8.0`.
+
+### Added
+
+- `pnpm release:checks`: runs the full verification command set, validates every
+  committed evidence pack against its versioned JSON Schema, records SHA-256 digests and
+  assembles the A01–A09 gate matrix into `evidence/release-checks.json`.
+- `pnpm release:verify`: offline verification of the committed matrix, wired into CI.
+- `schemas/release-checks.schema.json`, S07 and S08 verification records.
+
+### Gate matrix
+
+| Gate | Status |
+| --- | --- |
+| A01 Portfolio | pass |
+| A02 NAV and dealing | pass |
+| A03 Eligibility | pass |
+| A04 Account abstraction | pass |
+| A05 Chain | pass with recorded limitations |
+| A06 Accounting | pass |
+| A07 Economics and operations | pass |
+| A08 Public release | pending (S09/S10) |
+| A09 AI Policy Lab | pass |
+
+Summary: 7 pass, 1 pass with recorded limitations, 1 pending, 0 failed; release-candidate
+flag true.
+
+### Recorded A05 limitations
+
+- Blob data availability is not demonstrated: the execution-only local L1 posts calldata
+  batches; the consensus-backed Kurtana lane is blocked by an upstream image/genesis
+  mismatch. Follow-up is recorded in the matrix.
+- L1 consensus finality is not modelled: L2 safe/finalized heads and the L1 head are
+  recorded instead.
+
+### Release candidate
+
+`v0.8.0` is a release candidate. Final `v1.0.0` requires A08 on its commit: the public
+replay URL verified signed out, a clean-browser replay check, a downloadable evidence
+pack and the 60-second film.
+
+Evidence asset: `release-checks.json`.
+
 ## Release rules
 
 - A release requires the acceptance gates covered by its step to have evidence
