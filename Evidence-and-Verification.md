@@ -39,6 +39,18 @@ Verify offline with `pnpm a05:verify` (also part of CI). Re-capture locally with
 `pnpm devnet:local:up && pnpm local:evidence`. Both packs record the calldata
 data-availability mode and the absence of blob-DA evidence explicitly.
 
+## A07 economics and operations
+
+- `evidence/a07/bundle-reconciliation.json` — measured two-operation sponsored bundle in
+  wei with allocations, failed/unattributable bucket, residual and named reconciliation
+  differences.
+- `benchmarks/` — cost experiment, RPC failover, batch publication, indexer restore,
+  delayed NAV, performance, operating dashboard, provider evaluation and incident
+  report.
+
+Verify offline with `pnpm a07:verify` (also in CI). Regenerate with
+`pnpm a07:economics`, `pnpm a07:operations` and `pnpm a07:batch-drill`.
+
 ## Verification
 
 ```bash

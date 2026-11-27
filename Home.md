@@ -36,6 +36,7 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 
 ## Start here
 
+- [[Economics-and-Operations]] — measured bundle reconciliation, cost experiment, drills and dashboard
 - [[Rollup-Devnet]] — controlled local OP Stack, protocol-run and bridge evidence
 - [[Architecture]] — components, settlement states and determinism rules
 - [[Fixtures]] — G01, P01, calendar and instruments

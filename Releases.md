@@ -183,6 +183,36 @@ DA remains an open gap.
 
 Verification record: `docs/verification/s06-protocol-run.md`.
 
+## v0.7.0 — Economics and operations
+
+Tag: `v0.7.0`.
+
+### Added
+
+- `@eurorollup/economics`: measured bundle reconciliation, interactive cost experiment,
+  sponsorship funding guard and chain operator economics.
+- `pnpm a07:economics`, `pnpm a07:operations`, `pnpm a07:batch-drill` evidence builders
+  and the offline `pnpm a07:verify` verifier (also in CI).
+- Browser view **Economics & operations** and API endpoints for the observed run,
+  scenario evaluation and the operating dashboard.
+- `docs/economics/` and `docs/operations/` (drills, provider evaluation, incident
+  postmortem).
+
+Evidence assets attached to the release:
+
+- `bundle-reconciliation.json` — real two-operation sponsored ERC-4337 bundle: sponsor
+  payment `472351559302104` wei; allocations plus failed/unattributable bucket plus
+  residual reproduce the bundle total; unavailable fee components recorded as null.
+- `cost-experiment.json` — five scenarios, budget exhaustion and unavailable handling.
+- `rpc-failover.json`, `indexer-restore.json`, `nav-source-drill.json`,
+  `batch-publication-drill.json` — operating drills with measured recovery and
+  reconciliation results.
+- `performance.json` — 200 portfolio reads and 30 real proof generations.
+- `operations-dashboard.json`, `provider-evaluation.json`, `incident-report.json` —
+  dashboard snapshot, weighted provider evaluation and simulated incident postmortem.
+
+Verification record: `docs/economics/README.md`, `docs/operations/README.md`.
+
 ## Release rules
 
 - A release requires the acceptance gates covered by its step to have evidence
