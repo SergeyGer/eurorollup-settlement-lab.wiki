@@ -36,6 +36,7 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 
 ## Start here
 
+- [[Public-Replay]] — public replay URL, downloadable release package and A08 public checks
 - [[Release-Verification]] — A01–A09 gate matrix, offline release-check verifier and release candidate
 - [[Economics-and-Operations]] — measured bundle reconciliation, cost experiment, drills and dashboard
 - [[Rollup-Devnet]] — controlled local OP Stack, protocol-run and bridge evidence

@@ -258,6 +258,32 @@ pack and the 60-second film.
 
 Evidence asset: `release-checks.json`.
 
+## v0.9.0 — Public replay and release packaging
+
+Tag: `v0.9.0`.
+
+### Added
+
+- GitHub Pages replay: <https://sergeyger.github.io/eurorollup-settlement-lab/>
+- `pnpm release:package`: deterministic source archive with a SHA-256 manifest,
+  re-extracted and verified before publication.
+- `pnpm a08:public-check` and `pnpm a08:verify`: public replay, clean-browser, quickstart,
+  public-link and downloadable-package checks with an offline verifier in the
+  release-check matrix.
+- Release documentation and A08 evidence schemas.
+
+### Evidence assets
+
+- `eurollup-settlement-lab-0.9.0.tar.gz` — downloadable release package (289 manifest entries).
+- `public-release.json` — unauthenticated public replay/clean-browser/quickstart/link/package checks.
+- `release-package.json` — deterministic package manifest verification.
+- `release-checks.json` — A01–A09 matrix: 7 pass, 1 pass with recorded limitations (A05), 1 pending (A08 film), 0 failed.
+
+### Status
+
+A08 stays pending until the 60-second film exists in S10. Final `v1.0.0` requires A08
+on its commit.
+
 ## Release rules
 
 - A release requires the acceptance gates covered by its step to have evidence

@@ -51,6 +51,15 @@ data-availability mode and the absence of blob-DA evidence explicitly.
 Verify offline with `pnpm a07:verify` (also in CI). Regenerate with
 `pnpm a07:economics`, `pnpm a07:operations` and `pnpm a07:batch-drill`.
 
+## A08 public release
+
+- `evidence/a08/public-release.json` — unauthenticated public replay, clean-browser
+  checks, quickstart commands, public links and downloadable package verification.
+- `evidence/a08/release-package.json` — deterministic package manifest verification.
+
+Verify offline with `pnpm a08:verify`; regenerate with `pnpm release:package` and
+`pnpm a08:public-check`.
+
 ## Release checks
 
 `evidence/release-checks.json` is the machine-readable A01–A09 gate matrix: it lists each
