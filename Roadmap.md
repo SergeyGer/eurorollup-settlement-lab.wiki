@@ -18,7 +18,7 @@ are tagged as GitHub Releases.
 | S07 | Economics and operations | Released as `v0.7.0` |
 | S08 | Verification gates A01–A09 and release candidate | Released as `v0.8.0` |
 | S09 | Public replay and release packaging | Released as `v0.9.0` |
-| S10 | 60-second release film | Next |
+| S10 | 60-second release film | Released as `v1.0.0` |
 | S08 | Verification gates A01-A09 | Planned |
 | S09 | Public release | Planned |
 | S10 | Release film | Planned |

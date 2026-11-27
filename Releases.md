@@ -284,6 +284,54 @@ Tag: `v0.9.0`.
 A08 stays pending until the 60-second film exists in S10. Final `v1.0.0` requires A08
 on its commit.
 
+## v1.0.0 — Release film and final release
+
+Tag: `v1.0.0`.
+
+### Release film
+
+- 60.0 s, exactly 1800 frames at 1920×1080 and constant 30 fps, H.264 video with AAC
+  48 kHz stereo audio.
+- Frames 0–149: social preview; frames 1650–1799: uninterrupted repository card with
+  the canonical URL on one line, readable at 720p.
+- Both journeys recorded from the release build: G01 portfolio (€200 tETH buy, €0.05
+  charge, €300 fund reservation, 3.125 units at €96) and the Policy Lab P01 comparison
+  with a genuine live `qwen3:4b` proposal (F-1450 Friday vs F-1530 Monday, €300 extra
+  reserved, 3.125 vs 3.000 units).
+- English narration follows the 131-word script; −15.9 LUFS integrated, −2.2 dBTP;
+  WebVTT captions burned inside a 5% safe margin; verbatim transcript and checksums.
+
+### Final gate matrix
+
+`evidence/release-checks.json`: 8 pass, 1 pass with recorded limitations (A05),
+0 pending, 0 failed. A08 passes with the completed film and signed-out public checks.
+
+| Gate | Status |
+| --- | --- |
+| A01 Portfolio | pass |
+| A02 NAV and dealing | pass |
+| A03 Eligibility | pass |
+| A04 Account abstraction | pass |
+| A05 Chain | pass with recorded limitations |
+| A06 Accounting | pass |
+| A07 Economics and operations | pass |
+| A08 Public release | pass |
+| A09 AI Policy Lab | pass |
+
+### Assets
+
+`eurollup-release-film-1.0.0.mp4`, `release-film.vtt`,
+`release-film-transcript.md`, `film-metadata.json`, `checksums.txt`,
+`social-preview-1280x640.png`, `eurollup-settlement-lab-1.0.0.tar.gz`,
+`release-checks.json`, `public-release.json`, `release-package.json`.
+
+### Publications
+
+- Public replay: <https://sergeyger.github.io/eurorollup-settlement-lab/>
+- Compatibility manifest, known limitations, benchmark conditions and dependency
+  notices under `docs/reference/`; per-step verification records under
+  `docs/verification/`.
+
 ## Release rules
 
 - A release requires the acceptance gates covered by its step to have evidence

@@ -51,6 +51,14 @@ data-availability mode and the absence of blob-DA evidence explicitly.
 Verify offline with `pnpm a07:verify` (also in CI). Regenerate with
 `pnpm a07:economics`, `pnpm a07:operations` and `pnpm a07:batch-drill`.
 
+## A08 film
+
+- `media/film/film-metadata.json` — frame count, duration, codecs, static frame ranges,
+  loudness, captions, transcript, end-card URL readability at 720p, signed-out links
+  and checksums.
+- `media/film/release-film.vtt` — English WebVTT captions; the MP4 is attached to the
+  `v1.0.0` release as `eurollup-release-film-1.0.0.mp4`.
+
 ## A08 public release
 
 - `evidence/a08/public-release.json` — unauthenticated public replay, clean-browser
