@@ -4,6 +4,50 @@ Release notes and evidence artifacts are published as GitHub Releases. A release
 is tagged from a protected `main` commit whose CI run passed, and it carries the
 evidence for the acceptance gates covered by that step.
 
+## v1.2.0 — Settlement and protocol infrastructure
+
+Tag: `v1.2.0`. Release-code commit over which the evidence commit and attestation are
+recorded; the v1.1.0 film is carried unchanged as the media artifact.
+
+### Added
+
+- **Settlement data availability (SET-04)**: transferable settlement pack whose canonical
+  witness, pack digest and receipt log are re-verified from the chain; a tampered copy is
+  refused at the first mismatch.
+- **On-chain eligibility (SET-02)** with real UltraHonk proofs and root rotation, and
+  **sponsored orders (SET-03)** with negative paths against the pinned ERC-4337 EntryPoint.
+- **Consensus-backed lane (NET-01)**: pinned clients, blob DA transaction and beacon
+  sidecar commitment, L1 finality and an independent deriving verifier matching the
+  sequencer activity block hash. The earlier image/genesis blocker and its resolution stay
+  on record.
+- **Canonical reconciliation (LED-01)**: exact-block-hash anchors, noncanonical rejection,
+  orphan marking, rewind/replay, release-once reservations, duplicate delivery, interrupted
+  restart and per-asset conservation.
+- **Operations (OPS-01/OPS-02)**: six-run batch-setting benchmark (4 and 12 L1 blocks;
+  nearest-rank p50/p95, L1 expenditure, per-success cost, 4 blocks selected), money/authority
+  reconciliation, RPC failover, batcher pause/resume, indexer restore and a timelocked
+  two-of-three upgrade rehearsal with forward recovery.
+- **Independent acceptance (S22)**: 19 gates executed from a fresh clone of the accepted
+  commit and the clean accepted worktree, with explicit attribution; release-check matrix
+  8 pass, 1 pass with recorded limitations (A05), 0 pending, 0 failed.
+
+### Evidence assets
+
+`eurollup-settlement-lab-1.2.0.tar.gz`, `release-film.mp4`, `release-film.vtt`,
+`release-film-transcript.md`, `film-metadata.json`, `social-preview-1280x640.png`,
+`acceptance.json`, `public-release.json`, `release-package.json`, `release-checks.json`,
+`playback-checks.json`, `link-check.json`, `release-attestation-v1.2.0.json`,
+`release-assets.json`, `checksums.txt`.
+
+### Notes
+
+- The film is the owner-approved v1.1.0 cut, re-published unchanged; the player in the
+  replay starts with captions off.
+- The A05 matrix row keeps its recorded limitation; NET-01 separately demonstrates blob DA
+  and consensus-backed finality with the deriving verifier.
+- The independent acceptance was not executed on a separate host; the record attributes
+  exactly which gates ran in the clean clone, the accepted worktree and from evidence.
+
 ## v1.1.0 — Presentation update
 
 Tag: `v1.1.0`.

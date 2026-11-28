@@ -10,6 +10,15 @@ financial, legal or regulatory advice.
 
 ![Owner-approved EuroRollup Settlement Lab social preview: a fund order moves through euro clearing to an OP Stack Layer 2 settlement record, with an AI-proposed rule kept for human review](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/media/social-preview/approved-1280x640.png)
 
+## Latest release
+
+[`v1.2.0` — Settlement and protocol infrastructure](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.0)
+adds the settlement pack with a canonical witness and tamper refusal, on-chain eligibility,
+sponsored orders, a consensus-backed blob-DA lane with an independent deriving verifier,
+canonical reconciliation and reorg recovery, operations benchmarks and money/authority
+reconciliation, and the 19-gate [independent acceptance record](https://github.com/SergeyGer/eurorollup-settlement-lab/blob/main/docs/verification/s22-independent-acceptance.md).
+The carried 60-second film is attached to the release with separate WebVTT captions.
+
 ## What the project demonstrates
 
 A crypto purchase has filled while a fund subscription waits for its net asset

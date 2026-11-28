@@ -1,8 +1,11 @@
 # Release verification and the A01–A09 gate matrix
 
-> **Current published matrix:** `evidence/release-checks.json` on the `v1.0.0` tag —
+> **Current published matrix:** `evidence/release-checks.json` on the `v1.2.0` tag —
 > **8 pass, 1 pass with recorded limitations (A05), 0 pending, 0 failed**. Download:
-> [release-checks.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/release-checks.json).
+> [release-checks.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-checks.json).
+> Independent acceptance (19/19 gates qualified) and the release attestation:
+> [acceptance.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/acceptance.json),
+> [release-attestation-v1.2.0.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-attestation-v1.2.0.json).
 > The table below is the S08 release-candidate snapshot; the completed release supersedes
 > its A08 row.
 
@@ -40,12 +43,14 @@ the release-candidate decision.
 The controlled local lane proves batch publication and the canonical ETH withdrawal with
 the real portal timers. Two observations are recorded as missed instead of hidden:
 
-1. **Blob data availability** is not demonstrated: the execution-only local L1 posts
-   calldata batches, and the consensus-backed Kurtosis lane is blocked by an upstream
-   image/genesis mismatch. Follow-up: resolve the lane and re-capture A05 with blob
-   batches.
-2. **L1 consensus finality** is not modelled: there is no L1 consensus client on the
-   local lane. Follow-up: record L1 safe/finalized heads on the consensus-backed lane.
+1. **Blob data availability and L1 consensus finality on the A05 lane** were not
+   demonstrated in the A05 evidence: the execution-only local lane posts calldata batches.
+   NET-01 separately resolves the consensus-lane image/genesis mismatch and demonstrates
+   blob DA, a beacon sidecar commitment, L1 finality and an independent deriving verifier;
+   the A05 row keeps its historical limitation.
+2. **The canonical portal withdrawal is replayed on the accelerated calldata lane** with
+   the recorded clock acceleration in the A05 evidence; no production-latency claim is
+   made.
 
 ## Release-candidate decision
 
