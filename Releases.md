@@ -4,6 +4,38 @@ Release notes and evidence artifacts are published as GitHub Releases. A release
 is tagged from a protected `main` commit whose CI run passed, and it carries the
 evidence for the acceptance gates covered by that step.
 
+## v1.1.0 — Presentation update
+
+Tag: `v1.1.0`.
+
+### Added
+
+- Owner-approved C2 social preview used for the README first screen, GitHub Pages social
+  image, Wiki film page, repository Social Preview and film opening frames.
+- **Release film** view in the browser replay: streams the release MP4, English WebVTT
+  captions as a separate track (off by default, toggle), transcript, MP4 download and the
+  repository address.
+- Film re-cut: 1800 frames / 60.0 s at 1920x1080, approved-artwork opening, clean captures
+  following the narration, full-frame end card with the URL on the optical centre, no
+  burned-in captions.
+- README/Wiki navigation pass, `pnpm verify --pack` directory/manifest support,
+  `pnpm demo`/`devnet:up`/`devnet:down` aliases, `.gitattributes` LF policy,
+  `pnpm check:line-endings`, `pnpm check:sessions`, `pnpm check:film`, `pnpm check:social`,
+  REL-01 release attestations.
+
+### Evidence assets
+
+`eurollup-release-film-1.1.0.mp4`, `release-film.vtt`, `release-film-transcript.md`,
+`film-metadata.json`, `checksums.txt`, `eurollup-settlement-lab-1.1.0.tar.gz`,
+`playback-checks.json`, `release-checks.json`, `release-attestation-v1.1.0.json`,
+`link-check.json`, `social-preview.json`.
+
+### Notes
+
+- A human listening pass on speakers and a phone was not performed in the automation
+  environment; playback control checks and public asset checks are recorded instead.
+- A05 chain-lane limitations remain recorded with cause and follow-up; M8 targets them.
+
 ## v0.5.0 — Eligibility and sponsorship
 
 Delivers development step S05: the issuer's eligibility decision becomes a real

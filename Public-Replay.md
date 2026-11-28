@@ -7,6 +7,12 @@ The sandbox is published as a static browser replay on GitHub Pages:
 It needs no wallet, model key or network connection; every view runs against frozen
 fixtures. The local API lab is the only view that expects a running local API.
 
+## Release film view
+
+The replay includes a **Release film** tab with inline desktop/mobile playback, separate
+English captions (off by default), transcript, MP4 download and the repository address.
+See [[Release-Film]].
+
 ## What the replay contains
 
 - Recorded G01 settlement replay with the portfolio, receipts and journal.

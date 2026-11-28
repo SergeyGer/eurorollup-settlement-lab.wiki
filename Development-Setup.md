@@ -23,6 +23,10 @@ pnpm check:line-endings
 pnpm release:attest:verify
 pnpm check:links
 pnpm release:checks && pnpm release:verify
+pnpm check:line-endings
+pnpm check:sessions
+pnpm check:film
+pnpm check:social
 ```
 
 The `--pack` argument accepts either the pack directory or its `manifest.json`; the

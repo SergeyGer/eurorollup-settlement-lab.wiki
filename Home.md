@@ -38,7 +38,7 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 
 ## Start here
 
-- [[Release-Film]] — 60-second English-narrated film, captions, transcript and A08 film checks
+- [[Release-Film]] — 60-second film re-cut with separate captions, transcript and the accessible browser player
 - [[Public-Replay]] — public replay URL, downloadable release package and A08 public checks
 - [[Release-Verification]] — A01–A09 gate matrix, offline release-check verifier and release candidate
 - [[Economics-and-Operations]] — measured bundle reconciliation, cost experiment, drills and dashboard
@@ -59,12 +59,14 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 
 ## Status
 
-Release **1.0.0** is published. Development is documented in GitHub Issues and
-Milestones; every release and its evidence artifacts are listed on [[Releases]].
+Release **1.1.0** is published (presentation update), after the final **1.0.0** release.
+Development is documented in GitHub Issues and Milestones; every release and its evidence
+artifacts are listed on [[Releases]].
 
+- `v1.1.0` — presentation update: owner-approved C2 artwork, re-cut 60-second film with separate WebVTT captions and an accessible player, README/Wiki navigation, portability and release attestations.
 - `v1.0.0` — final release: 60-second English-narrated film, public replay, downloadable package and the complete A01–A09 matrix (A05 with recorded chain-lane limitations).
 - `v0.1.0`–`v0.9.0` — foundation, settlement core, AI Policy Lab, live local model, eligibility/sponsorship, controlled rollup devnet, economics/operations, release verification and public replay.
 
-Post-1.0 programme: presentation update `v1.1.0` (owner-approved social preview, investor-journey UX, publication navigation and the re-cut film) and settlement/protocol infrastructure `v1.2.0` (contract-backed settlement, consensus-backed lane and operations benchmarks). The repository plan is `docs/plan/post-1.0-audit-plan.md`.
+Post-1.0 programme: presentation update `v1.1.0` is complete (owner-approved social preview, investor-journey UX, publication navigation and the re-cut film) and settlement/protocol infrastructure `v1.2.0` (contract-backed settlement, consensus-backed lane and operations benchmarks). The repository plan is `docs/plan/post-1.0-audit-plan.md`.
 
 The source specification is preserved at `docs/reference/specification.md`. Fixture dates are test content; documentation records no current calendar dates.

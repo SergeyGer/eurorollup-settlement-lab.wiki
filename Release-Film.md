@@ -15,6 +15,24 @@ The required one-minute demonstration with English narration is published with t
   accessible player (owner-approved artwork pending).
 - Release identity and archive digests: `evidence/release-attestation.json`.
 
+## Watch
+
+The film plays in the browser replay's **Release film** view with a captions toggle:
+
+- Replay: <https://sergeyger.github.io/eurorollup-settlement-lab/> → **Release film**
+- [MP4 download](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.1.0/eurollup-release-film-1.1.0.mp4)
+- [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.1.0/release-film.vtt) (separate track, off by default)
+- [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.1.0/release-film-transcript.md)
+- Evidence: `media/film/film-metadata.json`, `evidence/s14/playback-checks.json`
+
+## Re-cut
+
+The `v1.1.0` cut uses the owner-approved C2 artwork for frames 0–149, starts the story at
+the €1,000 seed, holds the €0.05 charge and €799.95 balance, follows the €300 reservation
+to 3.125000 units, shows the question entering and the live-model proposal, holds F-1530's
+Friday/Monday quantities for three seconds and closes on a full-frame end card. Captions
+are never burned into the frames.
+
 ## Specification compliance
 
 | Requirement | Result |
