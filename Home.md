@@ -47,7 +47,6 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 - [[Evidence-and-Verification]] — reproducible packs and the verifier
 - [[Development-Setup]] — local commands and repository layout
 - [[Security]] — controls, reporting and scope
-- [[Releases]] — published versions and evidence artifacts
 - [[Partner API]] — endpoints, roles, idempotency and error contract
 - [[Policy Lab]] — the Friday cutoff experiment, contract and digests
 - [[Live Model Adapter]] — pinned local model, failure policy and A09 evaluation
@@ -58,26 +57,12 @@ more reserved at Friday close; the later order receives 3.000000 instead of
 
 ## Status
 
-Release 1.0 is in development, delivered in documented GitHub Issues and
-Milestones. Released steps:
+Release **1.0.0** is published. Development is documented in GitHub Issues and
+Milestones; every release and its evidence artifacts are listed on [[Releases]].
 
-- `v0.1.0` — foundation: frozen fixtures, integer money arithmetic, the
-  versioned UTC calendar, the G01 portfolio replay and a reproducible evidence
-  pack.
-- `v0.2.0` — settlement core: local partner API, durable event log and outbox,
-  idempotent orders, cancellation windows, typed SDK, browser Local API lab and
-  the A02/A06 evidence.
-- `v0.3.0` — AI Policy Lab: typed proposal contract, revisioned drafts,
-  deterministic P01 two-branch comparison, scenario API and browser Policy Lab.
-- `v0.4.0` — live local model adapter: pinned `qwen3:4b`, one-retry failure
-  policy, 40-prompt A09 evaluation and a genuine recorded live capture.
-- `v0.5.0` — eligibility and sponsorship: real Noir membership circuit,
-  three-persona policy matrix, browser proving and the sponsored account lane.
+- `v1.0.0` — final release: 60-second English-narrated film, public replay, downloadable package and the complete A01–A09 matrix (A05 with recorded chain-lane limitations).
+- `v0.1.0`–`v0.9.0` — foundation, settlement core, AI Policy Lab, live local model, eligibility/sponsorship, controlled rollup devnet, economics/operations, release verification and public replay.
 
-Next step: pinned local rollup, blob batch publication and bridge withdrawal.
+Post-1.0 programme: presentation update `v1.1.0` (owner-approved social preview, investor-journey UX, publication navigation and the re-cut film) and settlement/protocol infrastructure `v1.2.0` (contract-backed settlement, consensus-backed lane and operations benchmarks). The repository plan is `docs/plan/post-1.0-audit-plan.md`.
 
-Repository documentation is written in English and does not record current
-calendar dates; fixture dates are test content.
-
-The source specification is preserved in the repository at
-`docs/reference/specification.md`.
+The source specification is preserved at `docs/reference/specification.md`. Fixture dates are test content; documentation records no current calendar dates.

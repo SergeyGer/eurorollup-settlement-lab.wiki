@@ -3,6 +3,16 @@
 The required one-minute demonstration with English narration is published with the
 `v1.0.0` release as `eurollup-release-film-1.0.0.mp4`.
 
+## Where to watch
+
+- [Watch or download the MP4](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/eurollup-release-film-1.0.0.mp4)
+- [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/release-film.vtt)
+- [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/release-film-transcript.md)
+- Legacy inline burned captions are part of the v1.0.0 cut; the post-1.0 presentation
+  update re-cuts the film from clean captures with captions delivered separately and an
+  accessible player (owner-approved artwork pending).
+- Release identity and archive digests: `evidence/release-attestation.json`.
+
 ## Specification compliance
 
 | Requirement | Result |

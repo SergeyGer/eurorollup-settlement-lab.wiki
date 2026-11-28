@@ -13,12 +13,20 @@ pnpm scenario:api
 pnpm policy:replay
 pnpm policy:verify
 pnpm policy:eval -- --verify-only
-pnpm verify
+pnpm verify --pack evidence/g01   # also accepts evidence/g01/manifest.json
 pnpm dev
 pnpm api
-pnpm demo:partner
+pnpm demo              # alias of demo:partner
 pnpm api:openapi
+pnpm devnet:up && pnpm devnet:down
+pnpm check:line-endings
+pnpm release:attest:verify
+pnpm check:links
+pnpm release:checks && pnpm release:verify
 ```
+
+The `--pack` argument accepts either the pack directory or its `manifest.json`; the
+earlier manifest-only example was fixed in the repository CLI.
 
 ## Repository layout
 

@@ -35,5 +35,6 @@ verifies every manifest entry; the record is `evidence/a08/release-package.json`
 - the downloadable package extracted and matched against its manifest.
 
 `pnpm a08:verify` verifies the record offline and is part of the release-check matrix.
-A08 stays pending until the 60-second film exists in S10; final `v1.0.0` requires A08 on
-its commit.
+A08 **passes** on the `v1.0.0` commit with the completed release film; the current gate
+matrix is on [[Release-Verification]] and in `evidence/release-checks.json`. The film is
+published on [[Release-Film]].
