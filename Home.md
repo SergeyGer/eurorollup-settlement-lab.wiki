@@ -8,6 +8,8 @@ into a confirmed, replayable comparison.
 and identities. It moves no real funds, serves no real investors, and is not
 financial, legal or regulatory advice.
 
+![Owner-approved EuroRollup Settlement Lab social preview: a fund order moves through euro clearing to an OP Stack Layer 2 settlement record, with an AI-proposed rule kept for human review](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/media/social-preview/approved-1280x640.png)
+
 ## What the project demonstrates
 
 A crypto purchase has filled while a fund subscription waits for its net asset

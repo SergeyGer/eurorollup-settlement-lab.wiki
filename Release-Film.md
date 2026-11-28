@@ -3,6 +3,8 @@
 The required one-minute demonstration with English narration is published with the
 `v1.0.0` release as `eurollup-release-film-1.0.0.mp4`.
 
+![Owner-approved social preview used for the film opening shot](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/media/social-preview/approved-1280x640.png)
+
 ## Where to watch
 
 - [Watch or download the MP4](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/eurollup-release-film-1.0.0.mp4)
