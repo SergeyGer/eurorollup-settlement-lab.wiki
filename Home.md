@@ -72,12 +72,13 @@ refusal, on-chain eligibility, sponsored orders, the consensus-backed blob-DA la
 independent deriving verifier, canonical reconciliation and reorg recovery, operations
 benchmarks, money/authority reconciliation and the 19-gate independent acceptance record.
 
-The presentation remediation for the next public release (`v1.2.1`: README/reader
-navigation, direct public views, inline comparison evidence and film recut) is tracked in
-GitHub Issues, followed by the engineering remediation release `v1.3.0`. See [[Status]] for
+The public presentation remediation (`v1.2.1`: README/reader navigation, direct public
+views, inline comparison evidence and film recut) is published; physical-phone playback is
+an owner-accepted mobile-emulation alternative with the limitation recorded. The engineering
+remediation release `v1.3.0` is the active programme. See [[Status]] for
 the detailed current state and [[Roadmap]] for the delivery train.
 
-- `v1.2.1` — public presentation remediation (current).
+- `v1.2.1` — public presentation remediation (current; physical-device playback accepted as a recorded mobile-emulation alternative).
 - `v1.2.0` — settlement and protocol infrastructure.
 - `v1.1.0` — presentation update: owner-approved C2 artwork, re-cut 60-second film with
   separate WebVTT captions and an accessible player, README/Wiki navigation, portability

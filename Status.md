@@ -10,9 +10,10 @@ acceptance record, the release attestation and checksums.
 
 - Public presentation gates PUB-01/02/03, UI-01 and FILM-01 automated checks: qualified
   (FILM-01 11/11 automated).
-- **FILM-01 physical phone playback/listening: incomplete — owner action required** (open
-  the release player on a real phone, seek to 45 s, toggle captions, listen on phone and
-  speakers, record the device/OS/browser and result).
+- FILM-01 physical phone playback/listening: **accepted alternative with a recorded
+  limitation**. The owner confirmed a physical device is not available; the mobile-emulation
+  fast decode/seek and captions checks are accepted, and physical playback/speaker listening
+  remain unmeasured (not claimed as passed).
 - Release matrix: 8 pass, 1 pass with recorded limitations (A05), 0 pending, 0 failed.
 - Independent acceptance (v1.2.0 infrastructure milestone): 19/19 gates qualified.
 - Public replay: <https://sergeyger.github.io/eurorollup-settlement-lab/>.
@@ -22,11 +23,11 @@ acceptance record, the release attestation and checksums.
 
 The published remediation specification splits the next delivery into:
 
-- **M9 · Public presentation remediation (`v1.2.1`)** — README diet and content relocation
-  (done), direct addressable views and first-click destinations (done), version
-  consistency and the stale-link guard (done), inline comparison evidence summary (done),
-  film recut and automated media acceptance (done); physical phone playback/listening is
-  the single pending owner action. Tracking issue:
+- **M9 · Public presentation remediation (`v1.2.1`)** — complete: README diet and content
+  relocation, direct addressable views and first-click destinations, version consistency and
+  the stale-link guard, inline comparison evidence summary, film recut and automated media
+  acceptance; physical-device playback is the owner-accepted emulator alternative with the
+  limitation recorded. Tracking issue:
   [#86](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/86) through #90.
 - **M10 · Trace, benchmark and evaluation remediation (`v1.3.0`)** — sponsored order to
   L1 blob trace pack, T1–T6 platform acceptance and recovery, contract-backed per-order

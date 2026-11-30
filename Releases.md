@@ -28,8 +28,9 @@ Tag: `v1.2.1`.
 
 ### Notes
 
-- Physical phone playback/listening is the single incomplete acceptance item; the owner
-  action is recorded in the FILM-01 evidence and on the release page.
+- Physical phone playback/listening was not measured. The owner confirmed a physical device
+  is not available and accepted the recorded mobile-emulation alternative; the limitation is
+  recorded in the FILM-01 evidence and on the release page.
 - A05 keeps its recorded historical limitation; NET-01 separately demonstrates blob DA,
   consensus-backed finality and the deriving verifier.
 
