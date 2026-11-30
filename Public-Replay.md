@@ -9,9 +9,9 @@ fixtures. The local API lab is the only view that expects a running local API.
 
 ## Current release
 
-The current release is `v1.2.0` (settlement and protocol infrastructure); the replay and its
-release film are published from the protected `main` branch, and earlier tagged releases stay
-addressable. The current media reference is `docs/release/current.json`.
+The current release is `v1.2.1` (public presentation remediation); the replay and its
+re-cut release film are published from the protected `main` branch, and earlier tagged
+releases stay addressable. The current media reference is `docs/release/current.json`.
 
 ## Release film view
 

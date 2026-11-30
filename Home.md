@@ -12,8 +12,8 @@ financial, legal or regulatory advice.
 
 ## Latest release
 
-[`v1.2.0` — Settlement and protocol infrastructure](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.0)
-adds the settlement pack with a canonical witness and tamper refusal, on-chain eligibility,
+[`v1.2.1` — Public presentation remediation](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.1)
+adds direct addressable public views, inline Policy Lab comparison evidence, a re-cut 60-second film and version-consistent navigation. It builds on the settlement pack with a canonical witness and tamper refusal, on-chain eligibility,
 sponsored orders, a consensus-backed blob-DA lane with an independent deriving verifier,
 canonical reconciliation and reorg recovery, operations benchmarks and money/authority
 reconciliation, and the 19-gate [independent acceptance record](https://github.com/SergeyGer/eurorollup-settlement-lab/blob/main/docs/verification/s22-independent-acceptance.md).
@@ -66,7 +66,7 @@ units when the cutoff moves from 16:00 to 15:00 UTC.
 
 ## Status
 
-The current release is **[`v1.2.0`](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.0)** —
+The current release is **`v1.2.1`** — public presentation remediation: shorter README with Wiki delegation, direct addressable views, inline comparison evidence, version-consistent navigation and a re-cut 60-second film. Built on `v1.2.0` —
 settlement and protocol infrastructure: settlement pack with canonical witness and tamper
 refusal, on-chain eligibility, sponsored orders, the consensus-backed blob-DA lane with an
 independent deriving verifier, canonical reconciliation and reorg recovery, operations
@@ -77,7 +77,8 @@ navigation, direct public views, inline comparison evidence and film recut) is t
 GitHub Issues, followed by the engineering remediation release `v1.3.0`. See [[Status]] for
 the detailed current state and [[Roadmap]] for the delivery train.
 
-- `v1.2.0` — settlement and protocol infrastructure (current).
+- `v1.2.1` — public presentation remediation (current).
+- `v1.2.0` — settlement and protocol infrastructure.
 - `v1.1.0` — presentation update: owner-approved C2 artwork, re-cut 60-second film with
   separate WebVTT captions and an accessible player, README/Wiki navigation, portability
   and release attestations.

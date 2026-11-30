@@ -1,11 +1,11 @@
 # Release verification and the A01–A09 gate matrix
 
-> **Current published matrix:** `evidence/release-checks.json` on the `v1.2.0` tag —
+> **Current published matrix:** `evidence/release-checks.json` on the `v1.2.1` tag —
 > **8 pass, 1 pass with recorded limitations (A05), 0 pending, 0 failed**. Download:
-> [release-checks.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-checks.json).
+> [release-checks.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/release-checks.json).
 > Independent acceptance (19/19 gates qualified) and the release attestation:
-> [acceptance.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/acceptance.json),
-> [release-attestation-v1.2.0.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-attestation-v1.2.0.json).
+> [acceptance.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/acceptance.json),
+> [release-attestation-v1.2.1.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/release-attestation-v1.2.1.json).
 > The table below is the S08 release-candidate snapshot; the completed release supersedes
 > its A08 row.
 

@@ -4,6 +4,35 @@ Release notes and evidence artifacts are published as GitHub Releases. A release
 is tagged from a protected `main` commit whose CI run passed, and it carries the
 evidence for the acceptance gates covered by that step.
 
+## v1.2.1 — Public presentation remediation
+
+Tag: `v1.2.1`.
+
+### Added
+
+- README reduced to the intended-journey page with a documentation map; long material moved
+  to the Wiki destinations while keeping executable commands and schemas in the repository.
+- Direct addressable public views for the film player, seeded G01 portfolio, P01 experiment
+  and example receipt; reload/Back-safe, with a receipt view showing business outcome and a
+  real verification result.
+- Version consistency: a single declared current release/media reference, aligned Wiki and
+  README, and a guard that fails stale current-intent links even when they return HTTP 200.
+- Inline Policy Lab comparison evidence summary: deterministic comparison ID, source,
+  affected order F-1530, both quantities, digests, VERIFIED result, Download JSON inside the
+  summary, keyboard/focus and 390 px.
+- Re-cut 60-second film from the tested UI: allocated state held through frame 659, F-1530
+  quantities through the 44–55 s hold, inline evidence summary before 55 s; decoded media
+  checks 11/11, separate WebVTT captions off by default.
+- Deterministic source archive, release matrix, public/playback/link checks, package record,
+  independent acceptance record, release attestation and checksums.
+
+### Notes
+
+- Physical phone playback/listening is the single incomplete acceptance item; the owner
+  action is recorded in the FILM-01 evidence and on the release page.
+- A05 keeps its recorded historical limitation; NET-01 separately demonstrates blob DA,
+  consensus-backed finality and the deriving verifier.
+
 ## v1.2.0 — Settlement and protocol infrastructure
 
 Tag: `v1.2.0`. Release-code commit over which the evidence commit and attestation are

@@ -1,9 +1,10 @@
 # Roadmap
 
 **Latest release:** [`v1.2.0` — Settlement and protocol infrastructure](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.0).
-The `v1.1.0` presentation update and the `v1.2.0` infrastructure update are complete; the
-public presentation remediation (`v1.2.1`) and the trace/benchmark/evaluation remediation
-(`v1.3.0`) are the active programme described below.
+The `v1.1.0` presentation update and the `v1.2.0` infrastructure update are complete. The
+public presentation remediation (`v1.2.1`) is published; its only pending acceptance item is
+the owner's physical phone playback/listening check. The trace/benchmark/evaluation
+remediation (`v1.3.0`) is the active engineering programme.
 
 Release 1.0 is delivered in documented steps. Each step is a GitHub Issue with
 scope, acceptance evidence and specification references; milestone-sized steps

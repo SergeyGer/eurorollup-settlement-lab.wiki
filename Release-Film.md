@@ -1,8 +1,9 @@
 # Release film
 
-The required one-minute demonstration with English narration is published with the current
-release (`v1.2.0`) and carried unchanged from the `v1.1.0` cut; the `v1.0.0` cut remains in
-the archive.
+The required one-minute demonstration with English narration is re-cut for the current
+release (`v1.2.1`) from the tested UI: allocated state held through frame 659, F-1530
+quantities through the 44–55 s hold and the inline evidence summary before 55 s. Earlier
+cuts remain in the archive.
 
 ![Owner-approved social preview used for the film opening shot](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/media/social-preview/approved-1280x640.png)
 
@@ -12,9 +13,9 @@ The current film player is the first destination: open the public replay's **Rel
 view (captions off by default, toggle in the player). Matching media files are secondary:
 
 - [Open the film player](https://sergeyger.github.io/eurorollup-settlement-lab/?view=film)
-- [MP4 download](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film.mp4)
-- [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film.vtt) (separate track, off by default)
-- [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film-transcript.md)
+- [MP4 download](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/release-film.mp4)
+- [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/release-film.vtt) (separate track, off by default)
+- [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/release-film-transcript.md)
 
 ## Re-cut
 
@@ -59,7 +60,7 @@ genuine model output.
 
 ## Recorded media
 
-- `release-film.mp4` — attached to the current release (carried from `v1.1.0`).
+- `release-film.mp4` — attached to the current `v1.2.1` release.
 - `release-film.vtt` — English WebVTT captions.
 - `release-film.ass` — burned-in caption source with the safe-margin style.
 - `release-film-transcript.md` — verbatim transcript.
@@ -80,5 +81,5 @@ Full details: `docs/verification/s10-release-film.md`.
 ## Archive of earlier cuts
 
 Earlier cuts are labelled by release tag and kept addressable from the releases page: the
-`v1.1.0` cut (`eurollup-release-film-1.1.0.mp4`) and the `v1.0.0` cut
+`v1.2.0`/`v1.1.0` cut (`eurollup-release-film-1.1.0.mp4`) and the `v1.0.0` cut
 (`eurollup-release-film-1.0.0.mp4`, burned-in captions) remain available on their tags.

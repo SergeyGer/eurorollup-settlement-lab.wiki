@@ -127,7 +127,7 @@ pnpm check:readme                # README stays the intended-journey page
 ```
 
 Current records: `evidence/release-checks.json` (matrix), `evidence/s22/acceptance.json`
-(19-gate independent acceptance), `evidence/release-attestation-v1.2.0.json` (release
+(19-gate independent acceptance), `evidence/release-attestation-v1.2.1.json` (release
 attestation) and `evidence/a08/public-release.json` (public replay/film/package checks).
 The release page for the current tag links the same artifacts with checksums. Verification
 records live in `docs/verification/`; the gate matrix and release notes are linked from
