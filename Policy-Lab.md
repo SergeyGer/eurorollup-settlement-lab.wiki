@@ -102,3 +102,19 @@ Committed evidence: `evidence/policy-lab/p01-comparison.json` (deterministic com
 `evidence/policy-lab/eval.json` (40-prompt evaluation) and
 `evidence/policy-lab/live-model-draft.json` (recorded live capture). Verification record:
 `docs/verification/s03-policy-lab.md`.
+
+## Inline comparison evidence
+
+After confirmation, the result card opens a focused inline summary before any download. It
+shows the deterministic comparison identifier, the P01 source (fixture, origin and revision),
+the affected order, both quantities, the comparison/pack digests and the actual verification
+result against the committed CLI evidence. On the reference recorded run it selects
+`P01-F-1530`: Friday 3.125000 → Monday 3.000000, one of two orders affected, EUR 300 extra
+reserved. Other inputs derive the affected row from the computed result. Keyboard activation
+and focus return are supported, and the JSON export sits inside the summary as a secondary
+action.
+
+![Inline Policy Lab comparison evidence summary](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/docs/media/s26-policy-evidence.png)
+
+Evidence: `evidence/s26/policy-evidence.json` (desktop, keyboard, download and 390 px checks);
+verification record `docs/verification/s26-inline-evidence-summary.md`.
