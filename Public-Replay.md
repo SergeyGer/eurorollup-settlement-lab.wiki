@@ -7,6 +7,12 @@ The sandbox is published as a static browser replay on GitHub Pages:
 It needs no wallet, model key or network connection; every view runs against frozen
 fixtures. The local API lab is the only view that expects a running local API.
 
+## Current release
+
+The current release is `v1.2.0` (settlement and protocol infrastructure); the replay and its
+release film are published from the protected `main` branch, and earlier tagged releases stay
+addressable. The current media reference is `docs/release/current.json`.
+
 ## Release film view
 
 The replay includes a **Release film** tab with inline desktop/mobile playback, separate
