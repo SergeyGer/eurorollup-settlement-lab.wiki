@@ -10,7 +10,7 @@ The release-evidence and sign-off record for the candidate engineering revision 
 | Order trace | qualified |
 | Cost and latency | qualified |
 | Policy evaluation (AI-01) | **incomplete** — strict held-out thresholds not met; user decision needed |
-| Portability | **incomplete** — Linux verified, native Windows not available on this host |
+| Portability | qualified — Linux checkout and real GitHub Actions native Windows run |
 | Deferred user study | qualified (owner-approved deferral remains visible) |
 
 Maintainer checks: 26/26 passed on candidate commit `94d261b`; commands/exit codes are in the
