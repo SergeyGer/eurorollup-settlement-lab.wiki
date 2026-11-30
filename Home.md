@@ -66,14 +66,26 @@ units when the cutoff moves from 16:00 to 15:00 UTC.
 
 ## Status
 
-Release **1.1.0** is published (presentation update), after the final **1.0.0** release.
-Development is documented in GitHub Issues and Milestones; every release and its evidence
-artifacts are listed on [[Releases]].
+The current release is **[`v1.2.0`](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.0)** —
+settlement and protocol infrastructure: settlement pack with canonical witness and tamper
+refusal, on-chain eligibility, sponsored orders, the consensus-backed blob-DA lane with an
+independent deriving verifier, canonical reconciliation and reorg recovery, operations
+benchmarks, money/authority reconciliation and the 19-gate independent acceptance record.
 
-- `v1.1.0` — presentation update: owner-approved C2 artwork, re-cut 60-second film with separate WebVTT captions and an accessible player, README/Wiki navigation, portability and release attestations.
-- `v1.0.0` — final release: 60-second English-narrated film, public replay, downloadable package and the complete A01–A09 matrix (A05 with recorded chain-lane limitations).
-- `v0.1.0`–`v0.9.0` — foundation, settlement core, AI Policy Lab, live local model, eligibility/sponsorship, controlled rollup devnet, economics/operations, release verification and public replay.
+The presentation remediation for the next public release (`v1.2.1`: README/reader
+navigation, direct public views, inline comparison evidence and film recut) is tracked in
+GitHub Issues, followed by the engineering remediation release `v1.3.0`. See [[Status]] for
+the detailed current state and [[Roadmap]] for the delivery train.
 
-Post-1.0 programme: presentation update `v1.1.0` is complete (owner-approved social preview, investor-journey UX, publication navigation and the re-cut film) and settlement/protocol infrastructure `v1.2.0` (contract-backed settlement, consensus-backed lane and operations benchmarks). The repository plan is `docs/plan/post-1.0-audit-plan.md`.
+- `v1.2.0` — settlement and protocol infrastructure (current).
+- `v1.1.0` — presentation update: owner-approved C2 artwork, re-cut 60-second film with
+  separate WebVTT captions and an accessible player, README/Wiki navigation, portability
+  and release attestations.
+- `v1.0.0` — final release: 60-second English-narrated film, public replay, downloadable
+  package and the complete A01–A09 matrix (A05 with recorded chain-lane limitations).
+- `v0.1.0`–`v0.9.0` — foundation, settlement core, AI Policy Lab, live local model,
+  eligibility/sponsorship, controlled rollup devnet, economics/operations, release
+  verification and public replay.
 
-The source specification is preserved at `docs/reference/specification.md`. Fixture dates are test content; documentation records no current calendar dates.
+The source specification is preserved at `docs/reference/specification.md`. Fixture dates
+are test content; documentation records no current calendar dates.

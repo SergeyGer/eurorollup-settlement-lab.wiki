@@ -1,7 +1,8 @@
 # Release film
 
-The required one-minute demonstration with English narration is published with the
-`v1.0.0` release as `eurollup-release-film-1.0.0.mp4`.
+The required one-minute demonstration with English narration is published with the current
+release (`v1.2.0`) and carried unchanged from the `v1.1.0` cut; the `v1.0.0` cut remains in
+the archive.
 
 ![Owner-approved social preview used for the film opening shot](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/media/social-preview/approved-1280x640.png)
 
@@ -14,16 +15,6 @@ view (captions off by default, toggle in the player). Matching media files are s
 - [MP4 download](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film.mp4)
 - [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film.vtt) (separate track, off by default)
 - [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film-transcript.md)
-
-## Watch
-
-The film plays in the browser replay's **Release film** view with a captions toggle:
-
-- Replay: <https://sergeyger.github.io/eurorollup-settlement-lab/> → **Release film**
-- [MP4 download](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.1.0/eurollup-release-film-1.1.0.mp4)
-- [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.1.0/release-film.vtt) (separate track, off by default)
-- [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.1.0/release-film-transcript.md)
-- Evidence: `media/film/film-metadata.json`, `evidence/s14/playback-checks.json`
 
 ## Re-cut
 
@@ -68,7 +59,7 @@ genuine model output.
 
 ## Recorded media
 
-- `release-film.mp4` — attached to the `v1.0.0` release.
+- `release-film.mp4` — attached to the current release (carried from `v1.1.0`).
 - `release-film.vtt` — English WebVTT captions.
 - `release-film.ass` — burned-in caption source with the safe-margin style.
 - `release-film-transcript.md` — verbatim transcript.

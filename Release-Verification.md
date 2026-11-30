@@ -35,7 +35,7 @@ the release-candidate decision.
 | A05 Chain | pass with recorded limitations |
 | A06 Accounting | pass |
 | A07 Economics and operations | pass |
-| A08 Public release | pass (completed by the v1.0.0 film and public checks) |
+| A08 Public release | pass (completed by the release film and public checks) |
 | A09 AI Policy Lab | pass |
 
 ## A05 recorded limitations
@@ -55,7 +55,7 @@ the real portal timers. Two observations are recorded as missed instead of hidde
 ## Release-candidate decision
 
 `v0.8.0` was a release candidate: 7 pass, 1 pass with recorded limitations, 1 pending
-(A08), 0 failed. The final `v1.0.0` completed A08 — signed-out public replay, clean-browser
+(A08), 0 failed. The current release completed A08 — signed-out public replay, clean-browser
 check, downloadable package and the 60-second film — and the current matrix has no pending
 or failed gate. Rel-01 release identity is recorded in `evidence/release-attestation.json`.
 
