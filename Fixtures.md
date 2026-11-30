@@ -50,3 +50,17 @@ Weekend and fixture holidays are closed. Orders strictly before the cutoff
 enter the current dealing day. Spot price sources older than 60 seconds are
 refused; a waiting NAV accepts a newly issued record no older than 15 minutes
 for its valuation date.
+
+## Tagged fixture files
+
+The frozen inputs move with the repository; these are the files behind the tables above,
+linked at the current release tag `v1.2.0`:
+
+- G01 portfolio and redemption cases: [`fixtures/g01`](https://github.com/SergeyGer/eurorollup-settlement-lab/tree/v1.2.0/fixtures/g01)
+- P01 Friday cutoff experiment: [`fixtures/p01`](https://github.com/SergeyGer/eurorollup-settlement-lab/tree/v1.2.0/fixtures/p01)
+- Calendars: [`fixtures/calendar`](https://github.com/SergeyGer/eurorollup-settlement-lab/tree/v1.2.0/fixtures/calendar)
+- Instrument registry: [`fixtures/instruments.json`](https://github.com/SergeyGer/eurorollup-settlement-lab/blob/v1.2.0/fixtures/instruments.json)
+- Policy Lab fixtures: [`fixtures/policy-lab`](https://github.com/SergeyGer/eurorollup-settlement-lab/tree/v1.2.0/fixtures/policy-lab)
+
+Expected values are asserted by the test suite; the tables are the reader-facing summary,
+not a second source of truth.

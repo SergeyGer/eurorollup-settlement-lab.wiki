@@ -116,3 +116,19 @@ sponsored UserOperation receipts are verified with `pnpm eligibility:verify` and
 
 Committed release evidence lives under `evidence/`; transient runs stay in the
 ignored `evidence/tmp/`.
+
+## Release verification and current records
+
+```bash
+pnpm release:verify              # A01-A09 matrix, digests and commands
+pnpm s22:verify                  # independent acceptance record
+pnpm release:attest:verify       # release attestation
+pnpm check:readme                # README stays the intended-journey page
+```
+
+Current records: `evidence/release-checks.json` (matrix), `evidence/s22/acceptance.json`
+(19-gate independent acceptance), `evidence/release-attestation-v1.2.0.json` (release
+attestation) and `evidence/a08/public-release.json` (public replay/film/package checks).
+The release page for the current tag links the same artifacts with checksums. Verification
+records live in `docs/verification/`; the gate matrix and release notes are linked from
+[[Release-Verification]] and [[Releases]].

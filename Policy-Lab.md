@@ -85,3 +85,20 @@ pnpm policy:verify            # verify digests and replay
 
 Full documentation: `docs/policy-lab/p01-friday-cutoff.md` and
 `docs/verification/s03-policy-lab.md` in the repository.
+
+## Replay preview
+
+![AI Policy Lab: 1 of 2 orders changes dealing date and EUR 300.00 stays reserved over the weekend](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/docs/media/s03-policy-lab-impact.jpg)
+
+The browser ticket computes the comparison locally from the frozen P01 fixture, shows
+affected/total orders, extra cash reserved and per-order quantity changes, and compares its
+pack digest with the committed CLI pack. The inline evidence summary with the comparison
+identifier, source, affected order, both quantities, digest and verification result opens
+from the result card in the current public replay; the film shows the same surface.
+
+![AI Policy Lab live-mode proposal with model metadata and deterministic impact](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/docs/media/s04-policy-lab-live.jpg)
+
+Committed evidence: `evidence/policy-lab/p01-comparison.json` (deterministic comparison),
+`evidence/policy-lab/eval.json` (40-prompt evaluation) and
+`evidence/policy-lab/live-model-draft.json` (recorded live capture). Verification record:
+`docs/verification/s03-policy-lab.md`.

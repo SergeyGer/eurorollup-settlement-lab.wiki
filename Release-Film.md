@@ -5,15 +5,15 @@ The required one-minute demonstration with English narration is published with t
 
 ![Owner-approved social preview used for the film opening shot](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/media/social-preview/approved-1280x640.png)
 
-## Where to watch
+## Watch the current film
 
-- [Watch or download the MP4](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/eurollup-release-film-1.0.0.mp4)
-- [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/release-film.vtt)
-- [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.0.0/release-film-transcript.md)
-- Legacy inline burned captions are part of the v1.0.0 cut; the post-1.0 presentation
-  update re-cuts the film from clean captures with captions delivered separately and an
-  accessible player (owner-approved artwork pending).
-- Release identity and archive digests: `evidence/release-attestation.json`.
+The current film player is the first destination: open the public replay's **Release film**
+view (captions off by default, toggle in the player). Matching media files are secondary:
+
+- [Open the film player](https://sergeyger.github.io/eurorollup-settlement-lab/?view=film)
+- [MP4 download](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film.mp4)
+- [English WebVTT captions](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film.vtt) (separate track, off by default)
+- [Verbatim transcript](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.0/release-film-transcript.md)
 
 ## Watch
 
@@ -78,3 +78,16 @@ genuine model output.
 - `checksums.txt` — SHA-256 for every published media asset.
 
 Full details: `docs/verification/s10-release-film.md`.
+
+## Checks and recorded media
+
+- Preview poster: `media/social-preview/approved-1280x640.png`
+- Frame, audio, caption and link checks: `media/film/film-metadata.json`
+- Playback checks: `evidence/s14/playback-checks.json`
+- Release digests and attestation: the release assets and `evidence/release-attestation-v1.2.0.json`
+
+## Archive of earlier cuts
+
+Earlier cuts are labelled by release tag and kept addressable from the releases page: the
+`v1.1.0` cut (`eurollup-release-film-1.1.0.mp4`) and the `v1.0.0` cut
+(`eurollup-release-film-1.0.0.mp4`, burned-in captions) remain available on their tags.

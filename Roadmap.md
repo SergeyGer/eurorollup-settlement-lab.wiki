@@ -66,3 +66,22 @@ Planned: `v0.6.0` Pinned local rollup, `v0.7.0` Economics and operations,
 `v0.8.0` Verification gates, `v1.0.0` Public release.
 
 See the Releases page for published artifacts.
+
+## Remediation programme
+
+The published `v1.2.0` remediation specification splits the next delivery into two
+independently publishable milestones, tracked as GitHub Issues:
+
+- **M9 · Public presentation remediation (`v1.2.1`)** — README diet and content relocation;
+  direct addressable replay views and first-click destinations; version consistency with a
+  stale-link test; inline comparison evidence summary; film recut and media acceptance.
+  Tracking issues: [#86](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/86)
+  through #90.
+- **M10 · Trace, benchmark and evaluation remediation (`v1.3.0`)** — sponsored order to L1
+  blob trace pack; T1–T6 platform acceptance and recovery; contract-backed per-order
+  latency benchmark; frozen held-out 40-prompt evaluation; handover, portability and
+  release sign-off. Tracking issues:
+  [#96](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/96) through #95.
+
+The public presentation release ships once its own checks pass and does not wait for the
+engineering benchmark runs.

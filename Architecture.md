@@ -42,3 +42,23 @@ dEUR and eFUND use 6 decimals, tWETH 18. Issued units round down and residual
 cash returns to the investor. Zero-unit fills are rejected. The spot lane
 charges a fixed EUR 0.05; the fund lane charges the investor EUR 0. Price
 sources older than 60 seconds are refused.
+
+## Reader journeys
+
+| Journey | What a visitor can do |
+| --- | --- |
+| Investor portfolio | Buy or sell test wrapped ETH, subscribe or redeem fictional fund units, inspect cash reservations and policy holds. |
+| Product owner workspace | Ask an English question about the weekly fund cutoff, inspect the typed rule change, confirm it and compare affected orders side by side. |
+| Institutional developer | Place the same orders through the typed API, reproduce a scenario from saved policy versions and verify the evidence pack with a command-line verifier. |
+| Issuer and operator | Publish a synthetic NAV, rotate an eligibility root, diagnose a delayed batch and recover a projection, each with a defined authority and audit event. |
+| Public visitor | Watch the release film, step through the recorded settlement and run the reference policy comparison in the browser. |
+
+Model output and computed simulation results are always labelled separately: a proposal is
+not an execution, and every numerical outcome is calculated by the deterministic engine
+after confirmation.
+
+## Workspace and reader destinations
+
+The full workspace inventory and command list live on [[Development-Setup]]; architecture
+decisions are recorded in `docs/architecture/adr-01-execution.md` through
+`docs/architecture/adr-04-authority-and-upgrades.md`.

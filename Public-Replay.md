@@ -44,3 +44,21 @@ verifies every manifest entry; the record is `evidence/a08/release-package.json`
 A08 **passes** on the `v1.0.0` commit with the completed release film; the current gate
 matrix is on [[Release-Verification]] and in `evidence/release-checks.json`. The film is
 published on [[Release-Film]].
+
+## Replay preview
+
+The recorded G01 settlement runs the pure dealing engine locally. While the fund request
+awaits its authorized NAV, EUR 300.00 is shown once as pending cash and is not counted as a
+holding:
+
+![Recorded replay: spendable EUR 499.95 and EUR 300.00 pending while awaiting NAV](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/docs/media/s01-portfolio-reserved.jpg)
+
+The Local API lab drives the partner API through the typed SDK; after NAV publication the
+reservation becomes 3.125000 eFUND and the marked portfolio stays at EUR 999.95:
+
+![Local API lab: EUR 300.00 pending while the fund request awaits its NAV](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/docs/media/s02-live-pending.jpg)
+![Local API lab after allocation: 3.125000 eFUND at NAV 96.00](https://raw.githubusercontent.com/SergeyGer/eurorollup-settlement-lab/main/docs/media/s02-live-allocated.jpg)
+
+The Policy Lab preview and its inline evidence summary are shown on [[Policy-Lab]]. Every
+figure is reproducible from the frozen fixtures; see [[Fixtures]] and
+[[Evidence-and-Verification]].

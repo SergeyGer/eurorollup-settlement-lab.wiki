@@ -36,14 +36,12 @@ pending cash explicitly, and links every state change to a reproducible receipt.
 
 ## Golden fixtures
 
-G01 (one investor, two lifecycles): seed 1,000.00 dEUR, buy EUR 200 of tWETH at
-2,000.00 with a EUR 0.05 charge, reserve EUR 300 for eFUND, allocate 3.125000
-units at an authorized NAV of 96.00, closing value 999.95 dEUR.
-
-P01 (Friday cutoff experiment): two EUR 300 fund subscriptions. Moving the
-Friday cutoff from 16:00 to 15:00 UTC changes 1 of 2 orders and leaves EUR 300
-more reserved at Friday close; the later order receives 3.000000 instead of
-3.125000 units at the Monday NAV.
+The frozen G01 portfolio lifecycle and P01 Friday-cutoff experiment are summarised with
+their checkpoints, calendars and fixture file links on [[Fixtures]]; the Policy Lab
+comparison and its inline evidence summary are on [[Policy-Lab]]. The reference results are
+EUR 799.95 spendable after the EUR 200 spot fill plus fee, 3.125000 eFUND after the EUR 300
+reservation settles at NAV 96.00, and F-1530 moving from Friday 3.125000 to Monday 3.000000
+units when the cutoff moves from 16:00 to 15:00 UTC.
 
 ## Start here
 
