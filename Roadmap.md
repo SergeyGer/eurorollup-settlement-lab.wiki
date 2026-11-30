@@ -86,3 +86,10 @@ independently publishable milestones, tracked as GitHub Issues:
 
 The public presentation release ships once its own checks pass and does not wait for the
 engineering benchmark runs.
+
+
+## Handover readiness
+
+The `v1.3.0` handover gate table and maintainer checklist are recorded in
+[Handover](Handover). The release is **withheld**: AI-01 still needs a model-capacity or
+gate decision, and the native-Windows checkout run is not available on this host.
