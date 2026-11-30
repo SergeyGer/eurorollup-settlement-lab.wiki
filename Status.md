@@ -29,7 +29,9 @@ The published remediation specification splits the next delivery into:
   acceptance; physical-device playback is the owner-accepted emulator alternative with the
   limitation recorded. Tracking issue:
   [#86](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/86) through #90.
-- **M10 · Trace, benchmark and evaluation remediation (`v1.3.0`)** — sponsored order to
+- **M10 · Trace, benchmark and evaluation remediation (`v1.3.0`)**
+  - S28 TRACE-01 sponsored order → L1 blob trace pack, API/SDK extension and read-only
+    public recording: done. — sponsored order to
   L1 blob trace pack, T1–T6 platform acceptance and recovery, contract-backed per-order
   latency benchmark, frozen held-out 40-prompt evaluation, handover and portability.
   Tracking: [#96](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/96)

@@ -69,3 +69,13 @@ The typed SDK examples and the full endpoint reference live in
 `docs/api/partner-api.md`; the generated OpenAPI document is `docs/api/openapi.json` and is
 checked in CI with `pnpm api:openapi -- --check`. The browser Local API lab drives the same
 endpoints through the SDK and shows the observed reservations and receipts.
+
+## Order trace
+
+`GET /v1/runs/{runId}/evidence` includes the `trace` section for a traced sponsored order,
+and `GET /v1/traces/{runId}` returns the versioned trace pack on its own. The pack joins the
+SDK order to the EntryPoint user operation, the business settlement event, the canonical L2
+block, the batcher blob transaction, its beacon sidecar and L1 finality, and carries the
+independent deriving-node and exact-hash balance checks. The TypeScript SDK exposes
+`getRunEvidence()` and `getTrace()`; unrelated runs return `TRACE_NOT_FOUND`. The same
+recording is available read-only in the replay at `?view=trace`.
