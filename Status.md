@@ -33,7 +33,10 @@ The published remediation specification splits the next delivery into:
   - S28 TRACE-01 sponsored order → L1 blob trace pack, API/SDK extension and read-only
     public recording: done.
   - S29 platform acceptance T1–T6, duplicate/restart recovery, negative tests and cost
-    reporting: done (`pnpm s29:verify`). — sponsored order to
+    reporting: done (`pnpm s29:verify`).
+  - S30 contract-backed per-order benchmark: six raw runs, corrected per-order p95 ≈ 29.9 s,
+    L1 cost per success and the 12-block selection (changed from the historical 4-block
+    baseline) recorded (`pnpm s30:verify`). — sponsored order to
   L1 blob trace pack, T1–T6 platform acceptance and recovery, contract-backed per-order
   latency benchmark, frozen held-out 40-prompt evaluation, handover and portability.
   Tracking: [#96](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/96)
