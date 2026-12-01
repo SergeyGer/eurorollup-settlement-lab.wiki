@@ -34,6 +34,14 @@ Tag: `v1.2.1`.
 - A05 keeps its recorded historical limitation; NET-01 separately demonstrates blob DA,
   consensus-backed finality and the deriving verifier.
 
+## v1.3.0 — Engineering remediation (withheld, not published)
+
+**Status: not published.** There is no `v1.3.0` tag or release. The engineering remediation
+work (TRACE-01, T1–T6, BENCH-01 and the S32 handover evidence) is complete, but AI-01's genuine
+product-model acceptance run was not performed because no suitable GPU host is available and
+paid rental is not approved. No CPU rerun, mock substitution or threshold change is used.
+`v1.2.1` remains the public release; handover status is in [[Handover]].
+
 ## v1.2.0 — Settlement and protocol infrastructure
 
 Tag: `v1.2.0`. Release-code commit over which the evidence commit and attestation are

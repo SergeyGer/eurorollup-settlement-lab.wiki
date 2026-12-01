@@ -7,7 +7,8 @@
 > [acceptance.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/acceptance.json),
 > [release-attestation-v1.2.1.json](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/download/v1.2.1/release-attestation-v1.2.1.json).
 > The table below is the S08 release-candidate snapshot; the completed release supersedes
-> its A08 row.
+> its A08 row. `v1.3.0` is withheld: AI-01 acceptance was not performed because no suitable GPU
+> host is available; see [[Handover]].
 
 S08 turns the accumulated evidence into a machine-checked release matrix.
 

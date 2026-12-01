@@ -75,10 +75,12 @@ benchmarks, money/authority reconciliation and the 19-gate independent acceptanc
 The public presentation remediation (`v1.2.1`: README/reader navigation, direct public
 views, inline comparison evidence and film recut) is published; physical-phone playback is
 an owner-accepted mobile-emulation alternative with the limitation recorded. The engineering
-remediation release `v1.3.0` is the active programme. See [[Status]] for
-the detailed current state and [[Roadmap]] for the delivery train.
+remediation release `v1.3.0` is **withheld**: AI-01's genuine product-model acceptance run was
+not performed because no suitable GPU host is available. See [[Status]] for the detailed
+current state and [[Roadmap]] for the delivery train.
 
 - `v1.2.1` — public presentation remediation (current; physical-device playback accepted as a recorded mobile-emulation alternative).
+- `v1.3.0` — **not published / withheld**; AI-01 acceptance run deferred until a suitable GPU host exists.
 - `v1.2.0` — settlement and protocol infrastructure.
 - `v1.1.0` — presentation update: owner-approved C2 artwork, re-cut 60-second film with
   separate WebVTT captions and an accessible player, README/Wiki navigation, portability

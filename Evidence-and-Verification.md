@@ -132,3 +132,14 @@ attestation) and `evidence/a08/public-release.json` (public replay/film/package 
 The release page for the current tag links the same artifacts with checksums. Verification
 records live in `docs/verification/`; the gate matrix and release notes are linked from
 [[Release-Verification]] and [[Releases]].
+
+## AI-01 current state
+
+`evidence/s31/` holds the frozen final held-out set 3.0.0, the product adapter regression
+replay, the blind-review record, the frozen digests and failure-behaviour logs. The **40/40**
+figure is the label agreement in the blind review performed by an AI subagent, not an independent
+human reviewer. The genuine qwen3:4b product-model acceptance run (15 s per attempt, max two
+attempts, all 40 prompts, timeouts included) was **not performed — no suitable host**; it is
+deferred until an authorized GPU host exists. AI-01 is not claimed as passed and `v1.3.0` is
+withheld; `v1.2.1` remains public. `pnpm s31:verify` will validate the acceptance report once
+it exists, and `pnpm s31:acceptance` runs eval → verify → S32 handover on the GPU host.

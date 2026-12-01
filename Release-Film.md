@@ -76,10 +76,10 @@ Full details: `docs/verification/s10-release-film.md`.
 - Preview poster: `media/social-preview/approved-1280x640.png`
 - Frame, audio, caption and link checks: `media/film/film-metadata.json`
 - Playback checks: `evidence/s14/playback-checks.json`
-- Release digests and attestation: the release assets and `evidence/release-attestation-v1.2.0.json`
+- Release digests and attestation: the release assets and `evidence/release-attestation-v1.2.1.json`
 
 ## Archive of earlier cuts
 
 Earlier cuts are labelled by release tag and kept addressable from the releases page: the
-`v1.2.0`/`v1.1.0` cut (`eurollup-release-film-1.1.0.mp4`) and the `v1.0.0` cut
+`v1.2.1` re-cut (current) and the earlier `v1.2.0`/`v1.1.0` cut (`eurollup-release-film-1.1.0.mp4`) and the `v1.0.0` cut
 (`eurollup-release-film-1.0.0.mp4`, burned-in captions) remain available on their tags.

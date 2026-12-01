@@ -13,6 +13,9 @@ settlement system. It holds no real funds, identities or market data.
 - Private vulnerability reporting is enabled.
 - Local credentials, including the maintainer's `.git-token`, are ignored and
   never committed.
+- Current alert audit: **0 open Dependabot, code-scanning and secret-scanning alerts**.
+  Dependabot security updates are enabled; secret-scanning non-provider patterns and
+  validity checks are disabled by repository settings.
 
 ## Reporting
 

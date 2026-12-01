@@ -1,95 +1,62 @@
 # Roadmap
 
-**Latest release:** [`v1.2.0` — Settlement and protocol infrastructure](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.0).
-The `v1.1.0` presentation update and the `v1.2.0` infrastructure update are complete. The
-public presentation remediation (`v1.2.1`) is published; its only pending acceptance item is
-the owner's physical phone playback/listening check. The trace/benchmark/evaluation
-remediation (`v1.3.0`) is the active engineering programme.
-
-Release 1.0 is delivered in documented steps. Each step is a GitHub Issue with
-scope, acceptance evidence and specification references; milestone-sized steps
-are tagged as GitHub Releases.
-
-## Status
-
-| Step | Focus | Status |
-| --- | --- | --- |
-| S00 | Repository publication and governance | Complete: protected `main`, Wiki, issue plan and security settings |
-| S01 | Foundation: fixtures, money, calendar, replay | Released as `v0.1.0` |
-| S02 | Settlement core and partner API | Released as `v0.2.0` |
-| S03 | AI Policy Lab and P01 comparison | Released as `v0.3.0` |
-| S04 | Live local model adapter and 40-prompt evaluation | Released as `v0.4.0` |
-| S05 | Eligibility circuit, policy matrix and sponsored account lane | Released as `v0.5.0` |
-| S06 | Controlled local rollup, protocol run and bridge withdrawal | Released as `v0.6.0` |
-| S07 | Economics and operations | Released as `v0.7.0` |
-| S08 | Verification gates A01–A09 and release candidate | Released as `v0.8.0` |
-| S09 | Public replay and release packaging | Released as `v0.9.0` |
-| S10 | 60-second release film | Released as `v1.0.0` |
-| S08 | Verification gates A01-A09 | Planned |
-| S09 | Public release | Planned |
-| S10 | Release film | Planned |
-
-## Exit evidence by step
-
-| Step | Exit evidence |
-| --- | --- |
-| S00 | Protected `main`, Wiki, issue plan, security settings |
-| S01 | G01 evidence pack, fixture tests, replay UI, `v0.1.0` |
-| S02 | G01 via UI/API/SDK, dealing and invariant evidence, `v0.2.0` |
-| S03 | P01 comparison pack, cross-runtime hash equality, `v0.3.0` |
-| S04 | Typed contract, 40-prompt evaluation, `v0.4.0` |
-| S05 | Persona matrix, sponsored receipts, proof vectors, `v0.5.0` |
-| S06 | Protocol run, bridge trace, ADRs, `v0.6.0` |
-| S07 | Benchmarks, drills, provider evaluation, `v0.7.0` |
-| S08 | Per-gate artifacts and offline verifier, `v0.8.0` |
-| S09 | Public replay and release package, `v1.0.0` |
-| S10 | MP4, WebVTT and transcript |
-
-## Acceptance gates
-
-Release 1.0 requires A01-A09 evidence attached to its release commit: A01
-portfolio, A02 NAV and dealing, A03 eligibility, A04 account abstraction, A05
-chain, A06 accounting, A07 economics and operations, A08 public release, A09 AI
-Policy Lab.
-
-## Working agreements
-
-Pull requests and green CI are required on `main`; linear history, no force
-pushes. Money is integer base units. Simulation results are reproducible from
-canonical JSON hashes. Model output never executes directly. Repository
-documentation is English and does not record current calendar dates.
-
-## Release train
-
-Published: `v0.1.0` Foundation, `v0.2.0` Settlement core, `v0.3.0` AI Policy
-Lab, `v0.4.0` Live model adapter, `v0.5.0` Eligibility and sponsorship.
-Planned: `v0.6.0` Pinned local rollup, `v0.7.0` Economics and operations,
-`v0.8.0` Verification gates, `v1.0.0` Public release.
-
-See the Releases page for published artifacts.
+**Latest published release:** [`v1.2.1` — Public presentation remediation](https://github.com/SergeyGer/eurorollup-settlement-lab/releases/tag/v1.2.1).
+`v1.3.0` is **withheld**: no tag, release or version bump. The only incomplete handover gate is
+AI-01, whose genuine product-model acceptance run was not performed because no suitable GPU host
+or authorized free GPU runner is available and paid rental is not approved. See [[Handover]].
 
 ## Remediation programme
 
-The published `v1.2.0` remediation specification splits the next delivery into two
-independently publishable milestones, tracked as GitHub Issues:
+The v1.2.0 remediation specification split delivery into two milestones, tracked as GitHub
+Issues under the v1.2.0 remediation roadmap
+([#96](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/96)).
 
-- **M9 · Public presentation remediation (`v1.2.1`)** — README diet and content relocation;
-  direct addressable replay views and first-click destinations; version consistency with a
-  stale-link test; inline comparison evidence summary; film recut and media acceptance.
-  Tracking issues: [#86](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/86)
-  through #90.
-- **M10 · Trace, benchmark and evaluation remediation (`v1.3.0`)** — sponsored order to L1
-  blob trace pack; T1–T6 platform acceptance and recovery; contract-backed per-order
-  latency benchmark; frozen held-out 40-prompt evaluation; handover, portability and
-  release sign-off. Tracking issues:
-  [#96](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/96) through #95.
+| Milestone | Issue | Status |
+| --- | --- | --- |
+| M9 · Public presentation (`v1.2.1`) | [#86–#90](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/86) | **Complete and published**; film physical-device playback is the owner-accepted mobile-emulation fallback with the limitation recorded on the release page |
+| M10 · Trace, benchmark and evaluation (`v1.3.0`) | [#91–#95](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/91) | **Trace, acceptance and benchmark complete**; AI-01 acceptance run deferred (no suitable host); handover prepared and release withheld |
 
-The public presentation release ships once its own checks pass and does not wait for the
-engineering benchmark runs.
+### M10 detail
 
+| Step | Issue | Status |
+| --- | --- | --- |
+| S28 TRACE-01 | [#91](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/91) | Complete: sponsored order → EntryPoint → business event → L2 block → batcher blob → beacon slot → L1 finality, independent deriving verifier, API/SDK and read-only public recording |
+| S29 T1–T6 | [#92](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/92) | Complete: golden order, continuous trace, duplicate/restart recovery, canonical anchors, five negative controls, operating evidence and cost reporting |
+| S30 BENCH-01 | [#93](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/93) | Complete: six contract-backed raw runs, hash-correlated per-order p95 ≈ 29.9 s, reproducible rebuild and the corrected 12-block selection |
+| S31 AI-01 | [#94](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/94) | **Deferred — acceptance run not performed (no suitable host).** Frozen set 3.0.0, product adapter guardrails, failure behaviour and blind label review are complete; 40/40 is the label agreement in the blind review performed by an AI subagent (not an independent human reviewer). The genuine qwen3:4b product-model run at the product 15 s/two-attempt settings is deferred until a suitable authorized GPU host exists; no CPU reruns or threshold changes were made. |
+| S32 Handover | [#95](https://github.com/SergeyGer/eurorollup-settlement-lab/issues/95) | Prepared: gate table and 26/26 maintainer checks; Native Windows qualified by a real GitHub Actions `windows-latest` run; `v1.3.0` withheld |
 
-## Handover readiness
+## Historical milestones
 
-The `v1.3.0` handover gate table and maintainer checklist are recorded in
-[Handover](Handover). The release is **withheld**: AI-01 still needs a model-capacity or gate decision. Native
-Windows portability is qualified by the recorded native `windows-latest` run.
+| Milestone | Release | Status |
+| --- | --- | --- |
+| M0–M6 original delivery | `v0.1.0`–`v1.0.0` | Complete |
+| M7 presentation update | `v1.1.0` | Complete |
+| M8 settlement and protocol infrastructure | `v1.2.0` | Complete |
+| M9 public presentation remediation | `v1.2.1` | Complete and published |
+| M10 trace/benchmark/evaluation remediation | `v1.3.0` | Withheld — AI-01 acceptance run deferred |
+
+## Release train
+
+| Tag | Contents |
+| --- | --- |
+| `v0.1.0`–`v0.9.0` | Foundation, settlement core, Policy Lab, live adapter, eligibility/sponsorship, controlled rollup, economics/operations, verification and public replay |
+| `v1.0.0` | Public release: replay, evidence packs, 60-second film and captions |
+| `v1.1.0` | Presentation update: owner-approved artwork, re-cut film and accessible player |
+| `v1.2.0` | Settlement and protocol infrastructure: settlement pack, eligibility, sponsorship, consensus blob lane, reconciliation and 19-gate acceptance |
+| `v1.2.1` | Public presentation remediation: README/Wiki navigation, direct views, inline evidence, re-cut film and decoded media acceptance — **current public release** |
+| `v1.3.0` | **Not published / withheld** until AI-01 is accepted on a suitable host |
+
+## Acceptance gates
+
+The historical A01–A09 release matrix remains published with the releases. The remediation
+programme adds TRACE-01/T1–T6, BENCH-01 and AI-01; their current evidence is described in
+[[Evidence and Verification]] and the handover record. AI-01 is the only incomplete shipping
+gate and no threshold or product-setting change was made to make the release possible.
+
+## Working agreements
+
+Pull requests and green CI are required on `main`; linear history, no force pushes. Money is
+integer base units. Simulation results are reproducible from canonical JSON hashes. Model
+output never executes directly. Documentation is English and does not record current calendar
+dates; chat reports are Russian.
