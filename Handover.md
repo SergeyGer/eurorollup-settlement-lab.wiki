@@ -9,7 +9,7 @@ The release-evidence and sign-off record for the candidate engineering revision 
 | Film and UI | qualified with the recorded owner-accepted physical-device fallback |
 | Order trace | qualified |
 | Cost and latency | qualified |
-| Policy evaluation (AI-01) | **incomplete** — strict held-out thresholds not met; user decision needed |
+| Policy evaluation (AI-01) | **incomplete** — final set 3.0.0 and adapter ready; genuine product-model GPU acceptance run pending |
 | Portability | qualified — Linux checkout and real GitHub Actions native Windows run |
 | Deferred user study | qualified (owner-approved deferral remains visible) |
 
